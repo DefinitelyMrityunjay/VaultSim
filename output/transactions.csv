@@ -1,0 +1,678 @@
+transaction_id,agent_id,agent_name,persona_type,card_tier,timestamp,simulated_date,category,merchant,amount,currency,decision_type,reasoning,emotional_state,points_earned,world_events_active,life_events_active,agent_financial_stress,tick
+a3b0ab7f-93a0-4c8a-ba2d-a905827544af,c78cfeaf-a0ab-4493-9346-14ebdec600fb,Arya Sharma,young_professional,gold,2026-06-20T14:54:28.670675,2024-01-01,retail,Reliance Digital,658.75,INR,rule,,,658,,,0.3,0
+13eba09c-d3bc-4072-922d-93155b80d069,c78cfeaf-a0ab-4493-9346-14ebdec600fb,Arya Sharma,young_professional,gold,2026-06-20T14:54:28.670746,2024-01-01,entertainment,Amazon Prime,346.94,INR,rule,,,346,,,0.3,0
+68dd7962-ac1c-47c0-9567-c7e981023188,c78cfeaf-a0ab-4493-9346-14ebdec600fb,Arya Sharma,young_professional,gold,2026-06-20T14:54:28.670780,2024-01-01,groceries,Blinkit,702.05,INR,rule,,,2808,,,0.3,0
+6d65f4d9-255d-4050-a4c7-3fae573eefb9,c78cfeaf-a0ab-4493-9346-14ebdec600fb,Arya Sharma,young_professional,gold,2026-06-20T14:54:28.670846,2024-01-01,retail,Flipkart,658.75,INR,rule,,,658,,,0.3,0
+afc6a942-6402-4613-9112-f1543556230b,e6141466-cf83-4a87-bfb7-75ab2d05831f,Riya Bose,budget_conscious,green,2026-06-20T14:54:28.672230,2024-01-01,fuel,Reliance Petroleum,467.25,INR,rule,,,467,,,0.22,0
+b63d04a5-35e0-4144-821c-53f4f014b207,e6141466-cf83-4a87-bfb7-75ab2d05831f,Riya Bose,budget_conscious,green,2026-06-20T14:54:28.672262,2024-01-01,groceries,Big Bazaar,643.02,INR,rule,,,643,,,0.22,0
+486599ea-8887-452c-8b58-098b72f7df7d,669fb8a3-f7d6-45fe-b3c6-5b9d9a31d105,Vishal Mishra,suburban_family,gold,2026-06-20T14:54:28.672332,2024-01-01,groceries,DMart,771.56,INR,rule,,,3086,,,0.24,0
+99174def-c2ac-4416-b2f7-53d6769ece09,669fb8a3-f7d6-45fe-b3c6-5b9d9a31d105,Vishal Mishra,suburban_family,gold,2026-06-20T14:54:28.672350,2024-01-01,transit,Mumbai Metro,66.78,INR,rule,,,66,,,0.24,0
+fd2e5feb-9a1d-4335-9f0d-a6c8fabeec98,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.672397,2024-01-01,hotels,Taj Hotels,4068.1,INR,rule,,,16272,,,0.23,0
+9d85b3f7-2739-4019-8c5d-4dc7a29ce951,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.672453,2024-01-01,dining,McDonald's India,3129.54,INR,rule,,,12518,,,0.23,0
+623bca2b-0952-4e1e-9db5-59c4e97b9ce6,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.672493,2024-01-01,dining,Haldiram's,3124.32,INR,rule,,,12497,,,0.23,0
+9d142a86-0e7c-4ed8-83af-83cf54aaf0bc,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.672512,2024-01-01,hotels,OYO,976.78,INR,rule,,,3907,,,0.23,0
+5b14d9c7-2e57-48b1-82d3-706353a5676c,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.672548,2024-01-01,flights,SpiceJet,3402.38,INR,rule,,,13609,,,0.23,0
+a54c83c5-349f-491e-aaea-861c08d3c965,a0f6d673-84d5-417c-895b-17fc92e24323,Gaurav Dixit,young_professional,gold,2026-06-20T14:54:28.672758,2024-01-01,dining,Cafe Coffee Day,158.57,INR,rule,,,634,,,0.64,0
+064da170-c290-447e-b991-59e88eb94aba,a0f6d673-84d5-417c-895b-17fc92e24323,Gaurav Dixit,young_professional,gold,2026-06-20T14:54:28.672829,2024-01-01,transit,IRCTC,169.51,INR,rule,,,169,,,0.64,0
+19ef7306-790a-48b5-837d-9d0c23b5ac53,a0f6d673-84d5-417c-895b-17fc92e24323,Gaurav Dixit,young_professional,gold,2026-06-20T14:54:28.672855,2024-01-01,entertainment,Spotify,209.87,INR,rule,,,209,,,0.64,0
+5cdd9558-6d48-4902-bde3-0aa06f6ddd52,a0f6d673-84d5-417c-895b-17fc92e24323,Gaurav Dixit,young_professional,gold,2026-06-20T14:54:28.672873,2024-01-01,transit,Ola,158.08,INR,rule,,,158,,,0.64,0
+10374528-6561-4ab0-b9ce-02d3f2803de8,f6fb88ce-49fc-419a-8a3c-231d9d8042f4,Dhruv Chatterjee,suburban_family,gold,2026-06-20T14:54:28.672964,2024-01-01,flights,AirAsia India,3139.5,INR,rule,,,9418,,,0.39,0
+e3cd97a1-cdc0-4d9b-ba5d-69b03276ae35,f6fb88ce-49fc-419a-8a3c-231d9d8042f4,Dhruv Chatterjee,suburban_family,gold,2026-06-20T14:54:28.672982,2024-01-01,flights,Vistara,4395.3,INR,rule,,,13185,,,0.39,0
+4a81dc69-9cde-46ff-9c14-59b48bf1063a,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.673029,2024-01-01,hotels,Lemon Tree,1368.0,INR,rule,,,1368,,,0.1,0
+eed48cc5-d12b-4e41-91f3-934b15dc8c89,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.673044,2024-01-01,entertainment,BookMyShow,1182.03,INR,rule,,,1182,,,0.1,0
+407efa3a-d71f-42b0-be89-188b18812610,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.673142,2024-01-01,dining,Social,1651.98,INR,rule,,,6607,,,0.1,0
+f9cd491e-f926-482a-b4a5-6aabf4bbe3ea,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.673188,2024-01-01,flights,Air India,4446.0,INR,rule,,,13338,,,0.1,0
+fcc57a6f-c8ac-483a-bd2d-54b6c4af8c81,5b2fd184-60fc-44a5-b384-58eb192be81e,Pooja Yadav,retiree,green,2026-06-20T14:54:28.673254,2024-01-01,groceries,Nature's Basket,621.15,INR,rule,,,621,,,0.15,0
+5a818b1d-d070-4a28-b650-e6aab5c827ef,41822033-490d-4c34-ba42-8da11131a3e6,Sneha Shukla,side_hustler,green,2026-06-20T14:54:28.673286,2024-01-01,entertainment,BookMyShow,112.56,INR,rule,,,112,,,0.31,0
+f2f0e796-4076-4a68-8065-062a13f6f402,41822033-490d-4c34-ba42-8da11131a3e6,Sneha Shukla,side_hustler,green,2026-06-20T14:54:28.673301,2024-01-01,entertainment,Hotstar,146.17,INR,rule,,,146,,,0.31,0
+e6360d21-93a4-455e-8cb1-23c2568d31ed,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.673373,2024-01-01,hotels,Lemon Tree,1815.01,INR,rule,,,9075,,,0.42,0
+d94ea330-73d4-4585-93d1-c518e675fcfc,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.673427,2024-01-01,hotels,Lemon Tree,1137.6,INR,rule,,,5688,,,0.42,0
+530bb607-c258-4e0a-8891-977f89484b06,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.673544,2024-01-01,flights,Vistara,4313.4,INR,rule,,,21567,,,0.42,0
+fdf0798a-c32e-4083-88fd-bd108d3a6300,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.673563,2024-01-01,entertainment,Hotstar,338.4,INR,rule,,,338,,,0.42,0
+9882570d-5ee8-4338-befa-cc759be6c554,af19645d-b405-4f6e-8164-97acc2d5c7ad,Siddharth Singh,urban_foodie,gold,2026-06-20T14:54:28.673658,2024-01-01,dining,Haldiram's,414.24,INR,rule,,,1656,,,0.8,0
+3ae287a8-2673-4438-a28b-4fa5b7a900fc,af19645d-b405-4f6e-8164-97acc2d5c7ad,Siddharth Singh,urban_foodie,gold,2026-06-20T14:54:28.673676,2024-01-01,entertainment,PVR Cinemas,385.65,INR,rule,,,385,,,0.8,0
+db6b7b20-c629-4e39-bc72-a80a5eb2e690,7c768202-fe8f-48eb-9967-0487fb0fe4cd,Suresh Kumar,budget_conscious,green,2026-06-20T14:54:28.673732,2024-01-01,dining,Haldiram's,219.65,INR,rule,,,219,,,0.09,0
+25230ada-9da4-43c8-9716-b346fe1d9ddb,92e995fa-c94e-43d6-aad8-5a984d53a9cd,Arya Ghosh,urban_foodie,gold,2026-06-20T14:54:28.673765,2024-01-01,groceries,Reliance Fresh,415.96,INR,rule,,,1663,,,0.24,0
+bff71ea3-2a12-48cf-ab2d-44ce361cede9,92e995fa-c94e-43d6-aad8-5a984d53a9cd,Arya Ghosh,urban_foodie,gold,2026-06-20T14:54:28.673779,2024-01-01,retail,Myntra,682.0,INR,rule,,,682,,,0.24,0
+c8ef2653-f9ec-4197-a19a-1ab5cf4f1108,92e995fa-c94e-43d6-aad8-5a984d53a9cd,Arya Ghosh,urban_foodie,gold,2026-06-20T14:54:28.673793,2024-01-01,entertainment,Spotify,260.64,INR,rule,,,260,,,0.24,0
+eae8950c-31aa-45d9-bedf-42c7e68e72c3,92e995fa-c94e-43d6-aad8-5a984d53a9cd,Arya Ghosh,urban_foodie,gold,2026-06-20T14:54:28.673832,2024-01-01,dining,Haldiram's,349.17,INR,rule,,,1396,,,0.24,0
+c10931bf-d28d-44ac-9bf4-f1a0bb041a94,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.673893,2024-01-01,dining,Haldiram's,432.27,INR,rule,,,1729,,,0.45,0
+a49cee38-036e-466e-8ace-a8966b0a1f60,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.673908,2024-01-01,entertainment,BookMyShow,454.73,INR,rule,,,454,,,0.45,0
+67d9de15-719a-4c87-842f-25186e748f0d,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.673946,2024-01-01,retail,Amazon India,884.59,INR,rule,,,884,,,0.45,0
+85846b93-293a-44cf-8c6e-65f7eb1aeef2,25ae312e-4e51-4342-a98b-62fdcdad1017,Akash Tiwari,budget_conscious,green,2026-06-20T14:54:28.673993,2024-01-01,dining,Barbeque Nation,280.1,INR,rule,,,280,,,0.34,0
+3b450a98-1ec8-4d08-b629-0b1d061c97fb,25ae312e-4e51-4342-a98b-62fdcdad1017,Akash Tiwari,budget_conscious,green,2026-06-20T14:54:28.674007,2024-01-01,groceries,Blinkit,293.82,INR,rule,,,293,,,0.34,0
+cf98e27c-aced-4983-9b30-5d49cad5accb,25ae312e-4e51-4342-a98b-62fdcdad1017,Akash Tiwari,budget_conscious,green,2026-06-20T14:54:28.674021,2024-01-01,retail,Amazon India,643.25,INR,rule,,,643,,,0.34,0
+4af3a0f2-3972-4b65-80ba-4cb1423d4dff,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.674088,2024-01-01,flights,SpiceJet,8500.28,INR,rule,,,42501,,,0.42,0
+70f411d0-9886-4f33-8517-8fa7f50ee1b4,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.674151,2024-01-01,flights,IndiGo,13851.12,INR,rule,,,69255,,,0.42,0
+03d5c371-02b1-4910-ba3b-97c182b78f3a,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.674179,2024-01-01,dining,Zomato Dining,4542.5,INR,rule,,,13627,,,0.42,0
+f76e1713-f075-473d-8a98-0dac561514f2,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.674288,2024-01-01,flights,IndiGo,11616.14,INR,rule,,,58080,,,0.42,0
+5ed787a2-9879-4eda-916c-c5f081847fd6,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.674322,2024-01-01,entertainment,PVR Cinemas,3697.2,INR,rule,,,3697,,,0.42,0
+5625f364-4eae-4fcd-9d79-390aba415134,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.674387,2024-01-01,entertainment,BookMyShow,279.75,INR,rule,,,279,,,0.21,0
+cec67110-5a0e-4e64-8c48-79d7d7e99b61,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.674402,2024-01-01,entertainment,Spotify,536.46,INR,rule,,,536,,,0.21,0
+63123ff8-7d3f-4bfb-bc08-e2ba420b5424,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.674462,2024-01-01,flights,Akasa Air,4385.51,INR,rule,,,21927,,,0.4,0
+c8a15fba-75b1-45e3-a23e-305113463751,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.674496,2024-01-01,hotels,OYO,5352.76,INR,rule,,,26763,,,0.4,0
+d570176b-1c28-4491-a630-0a893ce94132,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.674527,2024-01-01,retail,Nykaa,16197.73,INR,rule,,,16197,,,0.4,0
+2009efa7-b860-44de-95e3-08ada5ca9f50,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.674559,2024-01-01,retail,Myntra,13361.46,INR,rule,,,13361,,,0.4,0
+2ef3a723-bd85-43af-a625-bb927f08611d,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.674635,2024-01-01,dining,McDonald's India,3437.52,INR,rule,,,10312,,,0.14,0
+dfc06411-cf69-458c-8913-112021edb7a9,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.674651,2024-01-01,retail,Croma,1250.03,INR,rule,,,1250,,,0.14,0
+6e99ba03-ae77-45e9-a085-2f5edc3ddb90,36e17ebe-26cc-4aae-9bd5-6b6bdcfbcdd8,Sachin Menon,side_hustler,business,2026-06-20T14:54:28.674691,2024-01-01,groceries,Zepto,475.63,INR,rule,,,951,,,0.41,0
+9669f945-e366-4f9c-b714-a41fd9d4a50e,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.674743,2024-01-01,dining,Zomato Dining,1358.71,INR,rule,,,1358,,,0.36,0
+944972fa-b65f-454b-abaa-7a9879e81488,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.674759,2024-01-01,groceries,Reliance Fresh,377.55,INR,rule,,,377,,,0.36,0
+a78f08af-e1be-4965-8b2a-0710e79515e8,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.674773,2024-01-01,retail,Croma,1235.8,INR,rule,,,1235,,,0.36,0
+8edeac2b-89b8-4d69-8068-8b3c1c172fc6,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.674827,2024-01-01,groceries,Blinkit,591.1,INR,rule,,,591,,,0.36,0
+6dad986e-302f-439f-b8b2-57f667bc0891,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.674844,2024-01-01,entertainment,PVR Cinemas,1858.92,INR,rule,,,1858,,,0.36,0
+3560e468-22bd-4eb7-9e95-5c446d63d47e,b55a3139-d13d-4757-8554-a9cd2846d584,Harsh Saxena,side_hustler,business,2026-06-20T14:54:28.674967,2024-01-01,hotels,Taj Hotels,2530.8,INR,rule,,,10123,,,0.15,0
+15b5cf67-1bdb-422b-90b5-fd1ef4f58c94,52defea3-971f-478e-a136-afbac5afceb9,Aditya Yadav,urban_foodie,gold,2026-06-20T14:54:28.675011,2024-01-01,fuel,BPCL,349.12,INR,rule,,,349,,,0.67,0
+1b4e674b-856a-4c77-8d2a-9c4fe5bb2a9e,52defea3-971f-478e-a136-afbac5afceb9,Aditya Yadav,urban_foodie,gold,2026-06-20T14:54:28.675029,2024-01-01,hotels,Oberoi Hotels,1723.68,INR,rule,,,1723,,,0.67,0
+50cc9208-cf81-4765-87a8-b5a05f538aa8,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.675076,2024-01-01,dining,Barbeque Nation,2806.88,INR,rule,,,8420,,,0.27,0
+a56219a5-27d3-42d7-9fde-d0983ce62963,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.675110,2024-01-01,transit,Rapido,709.44,INR,rule,,,709,,,0.27,0
+5c100cfd-7856-4ec7-b466-a6fe70df769a,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.675241,2024-01-01,transit,Ola,973.73,INR,rule,,,973,,,0.27,0
+2581b26c-170c-44d1-8cd6-b03ddd2fdb31,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.675356,2024-01-01,flights,SpiceJet,9512.99,INR,rule,,,47564,,,0.05,0
+39ed95b0-fa50-4c48-9f67-2b7d48073546,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.675395,2024-01-01,flights,IndiGo,9603.85,INR,rule,,,48019,,,0.05,0
+1edb86e7-dec3-4f64-85dc-14a5ee18555b,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.675411,2024-01-01,dining,Social,6727.5,INR,rule,,,20182,,,0.05,0
+ac0a73e1-9da5-4b69-a7e5-cc9753908fdd,f23f3e2a-f897-47a8-8c32-50ff35b9ef8d,Ananya Chatterjee,remote_worker,green,2026-06-20T14:54:28.675462,2024-01-01,hotels,ITC Hotels,1224.0,INR,rule,,,1224,,,0.3,0
+22375127-63bb-4b5a-af7f-171b3fad30f5,f23f3e2a-f897-47a8-8c32-50ff35b9ef8d,Ananya Chatterjee,remote_worker,green,2026-06-20T14:54:28.675476,2024-01-01,entertainment,Spotify,1346.48,INR,rule,,,1346,,,0.3,0
+ef454206-f068-4f47-a250-9e481ef5ea38,bbaacf94-f616-4d33-ab26-213b0ae7ab66,Sneha Ghosh,suburban_family,green,2026-06-20T14:54:28.675517,2024-01-01,groceries,Blinkit,947.13,INR,rule,,,947,,,0.18,0
+8b735423-2403-458d-a59d-c1dedf944362,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.675549,2024-01-01,groceries,Nature's Basket,1989.58,INR,rule,,,7958,,,0.22,0
+f916ca71-3a2d-4bc8-a3b8-747fd6cfdcb2,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.675589,2024-01-01,entertainment,Spotify,1558.99,INR,rule,,,1558,,,0.22,0
+b5d56db7-5017-4185-a5b1-28561c7bc5d6,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.675604,2024-01-01,transit,Ola,297.71,INR,rule,,,297,,,0.22,0
+ee40dc2c-cbcc-41f3-b77c-edcc9f0417d9,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.675617,2024-01-01,retail,Reliance Digital,2750.06,INR,rule,,,2750,,,0.22,0
+39cab689-d8c0-4144-8e57-33c94b08da81,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.675630,2024-01-01,fuel,Reliance Petroleum,467.25,INR,rule,,,467,,,0.22,0
+3a3ee89e-31ce-4de5-8fcb-e545747beaf4,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.675798,2024-01-01,dining,Social,2115.82,INR,rule,,,6347,,,0.25,0
+89797e5d-1408-4cfd-8036-4920984aa401,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.675931,2024-01-01,entertainment,PVR Cinemas,1453.62,INR,rule,,,1453,,,0.27,0
+1ab18517-91be-42e6-b8f8-026324e6c903,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.675972,2024-01-01,dining,Social,1949.79,INR,rule,,,5849,,,0.27,0
+69f898c8-8ffd-492e-923c-8a1f0117a528,4f0eed43-e326-4b02-98b9-a7c0f53b04e5,Rahul Varma,young_professional,gold,2026-06-20T14:54:28.676014,2024-01-01,dining,Barbeque Nation,543.35,INR,rule,,,2173,,,0.21,0
+3ded727f-4037-4584-963d-fb279c2ff58e,4f0eed43-e326-4b02-98b9-a7c0f53b04e5,Rahul Varma,young_professional,gold,2026-06-20T14:54:28.676077,2024-01-01,entertainment,Amazon Prime,309.96,INR,rule,,,309,,,0.21,0
+dc0d194c-6399-447f-8b21-c04296494e55,58a8e8ad-0980-4920-a798-1a00448000ed,Geeta Trivedi,side_hustler,green,2026-06-20T14:54:28.676240,2024-01-01,fuel,Indian Oil,438.38,INR,rule,,,438,,,0.33,0
+d8982d19-6783-4b7b-bd9a-10679ad5dd08,58a8e8ad-0980-4920-a798-1a00448000ed,Geeta Trivedi,side_hustler,green,2026-06-20T14:54:28.676317,2024-01-01,groceries,Zepto,277.57,INR,rule,,,277,,,0.33,0
+8a5b206d-15ec-49cc-942a-1c16814c5008,58a8e8ad-0980-4920-a798-1a00448000ed,Geeta Trivedi,side_hustler,green,2026-06-20T14:54:28.676345,2024-01-01,hotels,Taj Hotels,2284.56,INR,rule,,,2284,,,0.33,0
+0931dd1f-7909-4301-9cfe-901f41a25656,dbb6d036-3997-4e70-8677-8096b01668c2,Prateek Das,young_professional,gold,2026-06-20T14:54:28.676405,2024-01-01,transit,Delhi Metro,130.76,INR,rule,,,130,,,0.13,0
+6ff34ec2-7645-4be0-ab82-dd870487f1ef,dbb6d036-3997-4e70-8677-8096b01668c2,Prateek Das,young_professional,gold,2026-06-20T14:54:28.676421,2024-01-01,dining,Cafe Coffee Day,215.05,INR,rule,,,860,,,0.13,0
+9ed19399-a3b3-4fbb-8899-329d6b0a5197,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.676460,2024-01-01,dining,Zomato Dining,1611.7,INR,rule,,,6446,,,0.17,0
+4b6e0aec-ffa3-4a3d-9ada-f74e69a1480d,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.676474,2024-01-01,retail,Nykaa,2865.86,INR,rule,,,2865,,,0.17,0
+3622c36a-658d-4bac-ba2a-7621a8a9c3c7,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.676487,2024-01-01,retail,Amazon India,3500.28,INR,rule,,,3500,,,0.17,0
+a11e0a68-ac62-4c93-9404-2a40a1a7ad4e,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.676501,2024-01-01,retail,Amazon India,1919.02,INR,rule,,,1919,,,0.17,0
+dece26d8-3103-40a8-926f-32dbca344f22,a96a0875-8836-4c36-9e52-56c4931460da,Tanvi Rao,budget_conscious,green,2026-06-20T14:54:28.676559,2024-01-01,groceries,Zepto,595.7,INR,rule,,,595,,,0.36,0
+cca5a6bb-839f-4041-9786-622440aeebb0,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.676588,2024-01-01,dining,Barbeque Nation,4634.5,INR,rule,,,13903,,,0.76,0
+2daf860a-196c-468e-bf52-c3452e4815a3,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.676601,2024-01-01,entertainment,PVR Cinemas,2901.6,INR,rule,,,2901,,,0.76,0
+688200a4-a1f2-4b4c-b971-cc97db2746e5,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.676614,2024-01-01,dining,Social,4278.0,INR,rule,,,12834,,,0.76,0
+79b2df33-7be6-40f6-b9fc-114ce8634f78,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.676664,2024-01-01,entertainment,Netflix India,2418.0,INR,rule,,,2418,,,0.76,0
+f2a4af6f-2612-468e-b6f0-c7e7fd940411,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.676701,2024-01-01,dining,Haldiram's,3565.0,INR,rule,,,10695,,,0.76,0
+c7e88617-3e3b-44ea-9a13-cc59ac8da8aa,b6f444b7-d0e5-4da3-a412-a491a55a2970,Abhishek Banerjee,budget_conscious,green,2026-06-20T14:54:28.676808,2024-01-01,retail,Amazon India,639.37,INR,rule,,,639,,,0.35,0
+456d3721-b826-4273-8c97-2e294647eb93,b6f444b7-d0e5-4da3-a412-a491a55a2970,Abhishek Banerjee,budget_conscious,green,2026-06-20T14:54:28.676824,2024-01-01,fuel,BPCL,433.12,INR,rule,,,433,,,0.35,0
+dd7a34d7-8884-4f01-97bb-17a0bf7c5d99,b6f444b7-d0e5-4da3-a412-a491a55a2970,Abhishek Banerjee,budget_conscious,green,2026-06-20T14:54:28.676837,2024-01-01,dining,Barbeque Nation,282.96,INR,rule,,,282,,,0.35,0
+0779be5b-7111-4373-ae8c-04113d93c596,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.676882,2024-01-01,retail,Nykaa,1094.85,INR,rule,,,1094,,,0.05,0
+d55a43f5-97c1-4b4b-8f12-71c7657106f7,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.676896,2024-01-01,hotels,OYO,982.8,INR,rule,,,982,,,0.05,0
+54f985d1-6edb-454a-9b6b-da29f3dd447c,a44e8d2e-895f-42af-a2e3-96be99ec7190,Meera Das,retiree,gold,2026-06-20T14:54:28.676932,2024-01-01,groceries,Nature's Basket,505.53,INR,rule,,,2022,,,0.29,0
+c7a689a7-ddb1-4c25-a781-18f0d2d9f9e3,a44e8d2e-895f-42af-a2e3-96be99ec7190,Meera Das,retiree,gold,2026-06-20T14:54:28.676945,2024-01-01,retail,Myntra,662.62,INR,rule,,,662,,,0.29,0
+cfe1b45e-9233-4f86-a8aa-f3025407ea69,a44e8d2e-895f-42af-a2e3-96be99ec7190,Meera Das,retiree,gold,2026-06-20T14:54:28.676958,2024-01-01,groceries,DMart,302.67,INR,rule,,,1210,,,0.29,0
+393d0c54-802a-4683-87e5-c1207ff9d2f6,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.677037,2024-01-01,hotels,OYO,917.28,INR,rule,,,917,,,0.18,0
+bca64e38-a5af-40e3-9fe2-4dee4171638e,8cafc291-c82b-4f1c-9318-ca7d33490eed,Arya Mukherjee,suburban_family,gold,2026-06-20T14:54:28.677117,2024-01-01,fuel,Shell India,602.92,INR,rule,,,602,,,0.28,0
+7617ffb3-2391-468a-a7a6-092b41ccd46a,8cafc291-c82b-4f1c-9318-ca7d33490eed,Arya Mukherjee,suburban_family,gold,2026-06-20T14:54:28.677154,2024-01-01,retail,Croma,1155.67,INR,rule,,,1155,,,0.28,0
+9577771a-8002-4fda-a5e7-25885eed8c64,8cafc291-c82b-4f1c-9318-ca7d33490eed,Arya Mukherjee,suburban_family,gold,2026-06-20T14:54:28.677224,2024-01-01,dining,Social,946.2,INR,rule,,,3784,,,0.28,0
+d3a803fe-0947-466d-930f-c0fb29a787a7,8cafc291-c82b-4f1c-9318-ca7d33490eed,Arya Mukherjee,suburban_family,gold,2026-06-20T14:54:28.677275,2024-01-01,fuel,Shell India,639.92,INR,rule,,,639,,,0.28,0
+888c013d-2e16-4d3e-aa5c-f073cd8a64f2,4283d912-304a-4fd1-98e7-98c71574d089,Dhruv Das,retiree,gold,2026-06-20T14:54:28.677350,2024-01-01,fuel,Indian Oil,425.25,INR,rule,,,425,,,0.38,0
+55ec78e0-67b5-4a63-acb4-6cbfa6b746b6,4283d912-304a-4fd1-98e7-98c71574d089,Dhruv Das,retiree,gold,2026-06-20T14:54:28.677367,2024-01-01,groceries,Zepto,454.48,INR,rule,,,1817,,,0.38,0
+d6e664ed-9c88-4167-81f9-a1c69a09335e,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.677440,2024-01-01,flights,Akasa Air,3490.5,INR,rule,,,17452,,,0.21,0
+523a7e18-0268-4d3a-9a0a-57dab405c2bb,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.677457,2024-01-01,fuel,Essar Oil,635.62,INR,rule,,,635,,,0.21,0
+168cd3aa-23fd-404e-88d5-59476c25a0cc,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.677491,2024-01-01,flights,Akasa Air,3490.5,INR,rule,,,17452,,,0.21,0
+c6d0dc89-ceb4-4868-ac58-e8d336a5aaf8,acb85ba6-dceb-43df-9859-4bdf95a86136,Sneha Yadav,retiree,green,2026-06-20T14:54:28.677561,2024-01-01,groceries,Blinkit,378.68,INR,rule,,,378,,,0.47,0
+0e976092-e832-4cb0-bde6-c5a1e909783a,cb3bd3ee-3e71-4ac1-8ceb-16afe5ed17d4,Suresh Verma,retiree,gold,2026-06-20T14:54:28.677594,2024-01-01,dining,Social,234.6,INR,rule,,,938,,,0.3,0
+d4b1db55-6fd6-4682-a3e9-a498c937e169,cb3bd3ee-3e71-4ac1-8ceb-16afe5ed17d4,Suresh Verma,retiree,gold,2026-06-20T14:54:28.677609,2024-01-01,groceries,Zepto,308.18,INR,rule,,,1232,,,0.3,0
+7f03edc7-d2c8-4253-b07e-6fbcdb09288b,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.677666,2024-01-01,flights,Vistara,4832.1,INR,rule,,,24160,,,0.23,0
+0dfc360c-ae90-4eaf-8cf7-44dae4ee423b,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.677683,2024-01-01,fuel,BPCL,464.62,INR,rule,,,464,,,0.23,0
+70009dbc-6ef3-4c0d-ab0b-65c56d1c2d65,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.677697,2024-01-01,hotels,Oberoi Hotels,9505.92,INR,rule,,,47529,,,0.23,0
+3ae73c1d-df42-4dc2-ae92-57fa4608ad8e,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.677712,2024-01-01,transit,Delhi Metro,1327.5,INR,rule,,,1327,,,0.23,0
+0cc7bc65-5b1e-435b-b531-2c478f050ba7,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.677770,2024-01-01,retail,Reliance Digital,1738.6,INR,rule,,,1738,,,0.24,0
+17516f1e-0491-4df1-aac1-e34f6deba743,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.677804,2024-01-01,transit,Uber India,699.82,INR,rule,,,699,,,0.24,0
+34103d4f-aa40-494f-81a5-3de8a92c3ccd,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.677869,2024-01-01,fuel,Shell India,995.57,INR,rule,,,995,,,0.24,0
+2b1a8d7e-bb35-4eb8-b428-a60c5621acba,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.677992,2024-01-01,flights,Air India,5284.14,INR,rule,,,15852,,,0.24,0
+ff085d56-9129-4f1b-9130-52bc451e0868,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.678025,2024-01-01,flights,IndiGo,3432.0,INR,rule,,,10296,,,0.24,0
+ad021d88-9e89-47da-bdac-4f66182a16f9,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.678459,2024-01-01,entertainment,Amazon Prime,688.26,INR,rule,,,688,,,0.14,0
+e062a24e-ea9b-4816-af50-4277a898906e,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.678510,2024-01-01,flights,SpiceJet,2901.6,INR,rule,,,2901,,,0.14,0
+0fe8e1ad-647e-4173-a50a-efb95f66e127,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.678527,2024-01-01,retail,Reliance Digital,1247.62,INR,rule,,,1247,,,0.14,0
+3f371bdd-b583-42e8-bdb1-5a06a6277be2,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.678541,2024-01-01,groceries,DMart,1983.39,INR,rule,,,1983,,,0.14,0
+fe79a289-6b33-4328-9615-61c867e66b95,7d47b85f-bd09-4d44-ac44-85de1d8edda5,Aditi Varma,young_professional,gold,2026-06-20T14:54:28.678646,2024-01-01,retail,Flipkart,697.5,INR,rule,,,697,,,0.2,0
+8b018583-bbf9-474f-87f5-b9f4131b69a4,7d47b85f-bd09-4d44-ac44-85de1d8edda5,Aditi Varma,young_professional,gold,2026-06-20T14:54:28.678662,2024-01-01,dining,McDonald's India,207.0,INR,rule,,,828,,,0.2,0
+7b699b8b-26f7-4b30-80a8-66919cbaf4bd,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.678700,2024-01-01,dining,Cafe Coffee Day,5663.75,INR,rule,,,16991,,,0.03,0
+93ad24a7-824b-4ec6-873f-93ddb31e295e,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.678732,2024-01-01,hotels,OYO,3792.48,INR,rule,,,18962,,,0.03,0
+60c66eab-41b1-46cb-a0a6-761e6cc1ec7a,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.678762,2024-01-01,hotels,OYO,3529.06,INR,rule,,,17645,,,0.03,0
+830c51c9-99e5-4004-a247-03d9d589ada8,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.678791,2024-01-01,flights,Vistara,7819.79,INR,rule,,,39098,,,0.03,0
+c78bb27e-b74b-4de0-ae45-59cba0f699d2,c78cfeaf-a0ab-4493-9346-14ebdec600fb,Arya Sharma,young_professional,gold,2026-06-20T14:54:28.687010,2024-01-02,groceries,Big Bazaar,540.16,INR,rule,,,2160,,,0.3,1
+dcbf6c6b-1550-45ab-a50f-17a11369df44,c78cfeaf-a0ab-4493-9346-14ebdec600fb,Arya Sharma,young_professional,gold,2026-06-20T14:54:28.687197,2024-01-02,entertainment,Netflix India,275.19,INR,rule,,,275,,,0.3,1
+1c316020-434a-4bdf-9ac8-9e92fe853f57,e6141466-cf83-4a87-bfb7-75ab2d05831f,Riya Bose,budget_conscious,green,2026-06-20T14:54:28.687351,2024-01-02,hotels,Taj Hotels,2333.58,INR,rule,,,2333,,,0.22,1
+abd19ffc-cddd-4f85-bca7-926f47e6ae9a,e6141466-cf83-4a87-bfb7-75ab2d05831f,Riya Bose,budget_conscious,green,2026-06-20T14:54:28.687388,2024-01-02,entertainment,BookMyShow,181.15,INR,rule,,,181,,,0.22,1
+364d5a4b-d500-4843-aae0-2dde020953c5,669fb8a3-f7d6-45fe-b3c6-5b9d9a31d105,Vishal Mishra,suburban_family,gold,2026-06-20T14:54:28.687471,2024-01-02,groceries,Zepto,749.56,INR,rule,,,2998,,,0.24,1
+732e9220-233e-4e1a-aa93-489ba9f97f40,669fb8a3-f7d6-45fe-b3c6-5b9d9a31d105,Vishal Mishra,suburban_family,gold,2026-06-20T14:54:28.687502,2024-01-02,groceries,Big Bazaar,906.22,INR,rule,,,3624,,,0.24,1
+e6400a5c-64cd-4256-808e-5d3a24c2401c,669fb8a3-f7d6-45fe-b3c6-5b9d9a31d105,Vishal Mishra,suburban_family,gold,2026-06-20T14:54:28.687529,2024-01-02,entertainment,Hotstar,390.6,INR,rule,,,390,,,0.24,1
+3edcc1c7-b0cd-4eb6-9a42-8434aec746d8,669fb8a3-f7d6-45fe-b3c6-5b9d9a31d105,Vishal Mishra,suburban_family,gold,2026-06-20T14:54:28.687567,2024-01-02,dining,Cafe Coffee Day,389.95,INR,rule,,,1559,,,0.24,1
+8af2a20a-77d9-44be-bf6e-04e31ccff584,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.687740,2024-01-02,retail,Flipkart,619.5,INR,rule,,,1239,,,0.23,1
+08149f48-5d2e-4571-87d9-6d75441a0b59,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.687767,2024-01-02,retail,Amazon India,619.5,INR,rule,,,1239,,,0.23,1
+3e1b9156-2b1d-4cf9-b11f-fd17fd5c0583,a0f6d673-84d5-417c-895b-17fc92e24323,Gaurav Dixit,young_professional,gold,2026-06-20T14:54:28.687882,2024-01-02,dining,Cafe Coffee Day,312.07,INR,rule,,,1248,,,0.64,1
+8a17527b-da98-4cca-9cc3-890f90236f34,f6fb88ce-49fc-419a-8a3c-231d9d8042f4,Dhruv Chatterjee,suburban_family,gold,2026-06-20T14:54:28.688000,2024-01-02,groceries,Reliance Fresh,598.96,INR,rule,,,2395,,,0.39,1
+0ce28091-806b-49fe-bf83-3cb1406a8e8d,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.688104,2024-01-02,flights,Vistara,4788.0,INR,rule,,,14364,,,0.1,1
+298bfc0a-a386-4a63-ac50-11a1d652addb,5b2fd184-60fc-44a5-b384-58eb192be81e,Pooja Yadav,retiree,green,2026-06-20T14:54:28.688258,2024-01-02,groceries,Zepto,351.19,INR,rule,,,351,,,0.15,1
+9242d83f-c5b7-47f7-ba02-4425fefda2e4,5b2fd184-60fc-44a5-b384-58eb192be81e,Pooja Yadav,retiree,green,2026-06-20T14:54:28.688289,2024-01-02,retail,Myntra,647.5,INR,rule,,,647,,,0.15,1
+16d77602-d19d-4b9c-999e-d22e96f804a3,41822033-490d-4c34-ba42-8da11131a3e6,Sneha Shukla,side_hustler,green,2026-06-20T14:54:28.688459,2024-01-02,fuel,BPCL,445.45,INR,rule,,,445,,,0.31,1
+4138f450-9bf6-420a-b8d4-75b8c926eac4,41822033-490d-4c34-ba42-8da11131a3e6,Sneha Shukla,side_hustler,green,2026-06-20T14:54:28.688588,2024-01-02,fuel,Shell India,793.38,INR,rule,,,793,,,0.31,1
+ea122579-f004-4564-9fcb-6a935eb52aa2,41822033-490d-4c34-ba42-8da11131a3e6,Sneha Shukla,side_hustler,green,2026-06-20T14:54:28.688638,2024-01-02,dining,Barbeque Nation,571.65,INR,rule,,,571,,,0.31,1
+f1f4e917-01bd-4111-af0b-8537cc9da453,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.688854,2024-01-02,flights,IndiGo,2844.0,INR,rule,,,14220,,,0.42,1
+231275b7-86da-4596-8c2e-cd5099650c0c,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.689018,2024-01-02,hotels,Oberoi Hotels,2892.48,INR,rule,,,14462,,,0.42,1
+8ea94029-1f0a-4546-a197-35c66d1f2d36,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.689155,2024-01-02,flights,IndiGo,2908.4,INR,rule,,,14542,,,0.42,1
+35cc438a-ae48-49e1-8fe4-81d7498f7734,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.689248,2024-01-02,entertainment,PVR Cinemas,480.38,INR,rule,,,480,,,0.42,1
+62bfbcd2-abfe-4bdc-8e71-e9b90b47d22e,af19645d-b405-4f6e-8164-97acc2d5c7ad,Siddharth Singh,urban_foodie,gold,2026-06-20T14:54:28.689356,2024-01-02,dining,Zomato Dining,581.71,INR,rule,,,2326,,,0.8,1
+5205b187-18cd-43f8-80d2-0d3ba847a24c,af19645d-b405-4f6e-8164-97acc2d5c7ad,Siddharth Singh,urban_foodie,gold,2026-06-20T14:54:28.689374,2024-01-02,entertainment,Hotstar,239.32,INR,rule,,,239,,,0.8,1
+9527803a-e1aa-43b8-8de2-f24dd5455325,af19645d-b405-4f6e-8164-97acc2d5c7ad,Siddharth Singh,urban_foodie,gold,2026-06-20T14:54:28.689390,2024-01-02,groceries,Reliance Fresh,601.05,INR,rule,,,2404,,,0.8,1
+f918cf17-a570-443a-b260-52fafaeae529,af19645d-b405-4f6e-8164-97acc2d5c7ad,Siddharth Singh,urban_foodie,gold,2026-06-20T14:54:28.689404,2024-01-02,groceries,Zepto,263.24,INR,rule,,,1052,,,0.8,1
+f63587f0-49da-4382-914d-576fa19a3e01,7c768202-fe8f-48eb-9967-0487fb0fe4cd,Suresh Kumar,budget_conscious,green,2026-06-20T14:54:28.689467,2024-01-02,fuel,BPCL,501.38,INR,rule,,,501,,,0.09,1
+80cc6102-ee7a-4bef-aac0-ec757b0e0a1d,7c768202-fe8f-48eb-9967-0487fb0fe4cd,Suresh Kumar,budget_conscious,green,2026-06-20T14:54:28.689482,2024-01-02,groceries,DMart,315.15,INR,rule,,,315,,,0.09,1
+a23c3cf5-8f35-423d-bac9-ebbbaceb896a,7c768202-fe8f-48eb-9967-0487fb0fe4cd,Suresh Kumar,budget_conscious,green,2026-06-20T14:54:28.689495,2024-01-02,groceries,Blinkit,351.58,INR,rule,,,351,,,0.09,1
+3a09bbdb-e40d-4346-ba9a-5a3dbe31a10d,7c768202-fe8f-48eb-9967-0487fb0fe4cd,Suresh Kumar,budget_conscious,green,2026-06-20T14:54:28.689509,2024-01-02,fuel,Indian Oil,501.38,INR,rule,,,501,,,0.09,1
+210bd066-f29d-4910-9b75-80449af11d04,92e995fa-c94e-43d6-aad8-5a984d53a9cd,Arya Ghosh,urban_foodie,gold,2026-06-20T14:54:28.689565,2024-01-02,fuel,Shell India,462.0,INR,rule,,,462,,,0.24,1
+3671e96b-3725-4fdb-b231-59131b983df2,92e995fa-c94e-43d6-aad8-5a984d53a9cd,Arya Ghosh,urban_foodie,gold,2026-06-20T14:54:28.689606,2024-01-02,dining,McDonald's India,777.94,INR,rule,,,3111,,,0.24,1
+3a736642-a14e-477c-b5f8-e16bd399d3fc,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.689645,2024-01-02,dining,Cafe Coffee Day,364.58,INR,rule,,,1458,,,0.45,1
+9cb4f316-03e7-4ba4-9830-68f0897e3af1,25ae312e-4e51-4342-a98b-62fdcdad1017,Akash Tiwari,budget_conscious,green,2026-06-20T14:54:28.689674,2024-01-02,retail,Reliance Digital,581.0,INR,rule,,,581,,,0.34,1
+b85d8270-d7e1-4da8-88bc-1719508493b1,25ae312e-4e51-4342-a98b-62fdcdad1017,Akash Tiwari,budget_conscious,green,2026-06-20T14:54:28.689688,2024-01-02,groceries,Big Bazaar,494.85,INR,rule,,,494,,,0.34,1
+71184db4-7b84-45e7-b2f4-8dd63fd7e4d1,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.689724,2024-01-02,dining,Barbeque Nation,5391.75,INR,rule,,,16175,,,0.42,1
+ba57165d-90b8-444b-8f1e-edc0fb4b48e4,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.689761,2024-01-02,hotels,Taj Hotels,13170.45,INR,rule,,,65852,,,0.42,1
+a2e7f22f-8a99-436b-b763-2bdb97fb7dde,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.689794,2024-01-02,retail,Myntra,23075.57,INR,rule,,,23075,,,0.42,1
+1515c9f1-076c-4dbe-906c-852a3cfc194b,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.689848,2024-01-02,entertainment,BookMyShow,301.01,INR,rule,,,301,,,0.21,1
+68b906e5-6ca6-4016-9dfb-62842dedb597,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.689863,2024-01-02,entertainment,PVR Cinemas,389.41,INR,rule,,,389,,,0.21,1
+5db5cd5e-8221-41bc-accc-1f4dcce68159,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.689876,2024-01-02,entertainment,Netflix India,459.12,INR,rule,,,459,,,0.21,1
+ec11edf9-af7f-4afe-aeca-381df07f313c,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.689889,2024-01-02,entertainment,Spotify,440.3,INR,rule,,,440,,,0.21,1
+85d770fd-e51a-42b6-82fd-7bbc1974da3a,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.689943,2024-01-02,dining,Zomato Dining,4200.0,INR,rule,,,12600,,,0.4,1
+ee91215c-fd06-41b6-ae40-ddbddaed0e3d,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.689976,2024-01-02,flights,SpiceJet,6479.76,INR,rule,,,32398,,,0.4,1
+439e5cc1-32fe-4518-bc9c-02398a51d068,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.690009,2024-01-02,retail,Reliance Digital,7536.48,INR,rule,,,7536,,,0.4,1
+ef631bae-6841-42e4-91d6-521ccc7de82e,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.690058,2024-01-02,fuel,Indian Oil,820.3,INR,rule,,,820,,,0.14,1
+260ca77a-1fcb-4f54-8d27-8a2b309d81c7,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.690089,2024-01-02,dining,McDonald's India,2367.73,INR,rule,,,7103,,,0.14,1
+d3bd86b3-3414-4add-a7c7-1b2d4b6e49f0,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.690103,2024-01-02,hotels,Leela Palace,5274.01,INR,rule,,,26370,,,0.14,1
+9f25dcd8-f2c8-4f77-9552-a69cdb3b1980,36e17ebe-26cc-4aae-9bd5-6b6bdcfbcdd8,Sachin Menon,side_hustler,business,2026-06-20T14:54:28.690153,2024-01-02,dining,Haldiram's,404.11,INR,rule,,,1616,,,0.41,1
+87295bd9-fd96-4e26-b38b-1fe6e46f2fa0,36e17ebe-26cc-4aae-9bd5-6b6bdcfbcdd8,Sachin Menon,side_hustler,business,2026-06-20T14:54:28.690167,2024-01-02,entertainment,PVR Cinemas,114.48,INR,rule,,,228,,,0.41,1
+932c6628-3a1f-4bc9-8def-eae10357a805,36e17ebe-26cc-4aae-9bd5-6b6bdcfbcdd8,Sachin Menon,side_hustler,business,2026-06-20T14:54:28.690181,2024-01-02,retail,Nykaa,723.34,INR,rule,,,1446,,,0.41,1
+f5f7150c-3e60-4527-aa08-1d3f40b70a5b,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.690248,2024-01-02,transit,IRCTC,229.16,INR,rule,,,687,,,0.36,1
+7ed19bbd-984f-436a-975b-26e3a26bc2dc,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.690263,2024-01-02,entertainment,Netflix India,691.98,INR,rule,,,691,,,0.36,1
+3f161f7a-70c1-40ce-98ae-cf61b957ef9c,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.690276,2024-01-02,entertainment,Amazon Prime,1502.4,INR,rule,,,1502,,,0.36,1
+6d2ce857-9e4b-450a-9bc3-a465b10cadd0,b55a3139-d13d-4757-8554-a9cd2846d584,Harsh Saxena,side_hustler,business,2026-06-20T14:54:28.691491,2024-01-02,fuel,BPCL,485.63,INR,rule,,,971,,,0.15,1
+430aafca-21c7-49d8-80ed-f56689764bc7,b55a3139-d13d-4757-8554-a9cd2846d584,Harsh Saxena,side_hustler,business,2026-06-20T14:54:28.691523,2024-01-02,transit,Rapido,78.23,INR,rule,,,156,,,0.15,1
+eab70795-5eef-45ac-9b94-9ea8ebea59e3,b55a3139-d13d-4757-8554-a9cd2846d584,Harsh Saxena,side_hustler,business,2026-06-20T14:54:28.691542,2024-01-02,groceries,Nature's Basket,396.83,INR,rule,,,793,,,0.15,1
+3fa3216f-f7a2-4612-8468-241ba6ce90f3,b55a3139-d13d-4757-8554-a9cd2846d584,Harsh Saxena,side_hustler,business,2026-06-20T14:54:28.691655,2024-01-02,groceries,Blinkit,305.25,INR,rule,,,610,,,0.15,1
+466bb461-2f42-4990-8cbc-bdb7e99dccf5,b55a3139-d13d-4757-8554-a9cd2846d584,Harsh Saxena,side_hustler,business,2026-06-20T14:54:28.691676,2024-01-02,retail,Amazon India,647.5,INR,rule,,,1295,,,0.15,1
+6a80a2ec-f3f4-4280-ae74-9fc6eece8377,52defea3-971f-478e-a136-afbac5afceb9,Aditya Yadav,urban_foodie,gold,2026-06-20T14:54:28.691754,2024-01-02,entertainment,Hotstar,128.83,INR,rule,,,128,,,0.67,1
+e55c91b2-7409-491e-bb37-736764ab12e7,52defea3-971f-478e-a136-afbac5afceb9,Aditya Yadav,urban_foodie,gold,2026-06-20T14:54:28.691769,2024-01-02,transit,Delhi Metro,100.95,INR,rule,,,100,,,0.67,1
+3e709ebc-c64a-424f-b8b8-4d6553a376ca,52defea3-971f-478e-a136-afbac5afceb9,Aditya Yadav,urban_foodie,gold,2026-06-20T14:54:28.691815,2024-01-02,dining,Haldiram's,520.45,INR,rule,,,2081,,,0.67,1
+c21c2706-5aa6-4a3b-925b-3f03acb331fc,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.691926,2024-01-02,groceries,DMart,609.07,INR,rule,,,609,,,0.27,1
+4571f5f9-9a26-4723-ab11-9b2694dc74b7,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.691941,2024-01-02,dining,Cafe Coffee Day,1079.61,INR,rule,,,3238,,,0.27,1
+4cd42ae9-81d3-487d-91c7-a48a760c94bb,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.691982,2024-01-02,flights,Air India,3736.8,INR,rule,,,18684,,,0.27,1
+aa0b0f01-0634-42d0-b6c9-d8f4b5522774,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.692035,2024-01-02,dining,Cafe Coffee Day,1774.73,INR,rule,,,5324,,,0.27,1
+706e948d-853f-4c59-a52f-a49acce3fedc,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.692055,2024-01-02,fuel,BPCL,924.63,INR,rule,,,924,,,0.27,1
+0ef6397d-0d4d-41cb-8d78-807d631d7521,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.692150,2024-01-02,hotels,Oberoi Hotels,17623.42,INR,rule,,,88117,,,0.05,1
+add7dcb2-dc11-43de-800b-6ed2ba5f51fb,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.692166,2024-01-02,groceries,Nature's Basket,2052.7,INR,rule,,,2052,,,0.05,1
+eed52a69-3a18-40c6-af84-21361506487d,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.692196,2024-01-02,hotels,Lemon Tree,12903.31,INR,rule,,,64516,,,0.05,1
+dbf6b857-18a2-4c31-8ba0-53aae8fafb95,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.692211,2024-01-02,dining,Social,6142.5,INR,rule,,,18427,,,0.05,1
+061c6851-b1cb-4c99-9658-c8f5bdcb76ab,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.692240,2024-01-02,retail,Amazon India,20268.8,INR,rule,,,20268,,,0.05,1
+9c404aae-c9e5-4a81-91fe-d0fcea3e142a,f23f3e2a-f897-47a8-8c32-50ff35b9ef8d,Ananya Chatterjee,remote_worker,green,2026-06-20T14:54:28.692303,2024-01-02,retail,Flipkart,1590.55,INR,rule,,,1590,,,0.3,1
+7745184c-5140-483a-a314-8dc149cae09b,f23f3e2a-f897-47a8-8c32-50ff35b9ef8d,Ananya Chatterjee,remote_worker,green,2026-06-20T14:54:28.692316,2024-01-02,retail,Nykaa,2285.55,INR,rule,,,2285,,,0.3,1
+64629e72-cd24-4fa8-a14f-1279dc180872,f23f3e2a-f897-47a8-8c32-50ff35b9ef8d,Ananya Chatterjee,remote_worker,green,2026-06-20T14:54:28.692347,2024-01-02,flights,Vistara,4284.0,INR,rule,,,4284,,,0.3,1
+7770be6a-a483-496d-992e-b54111bb22ef,f23f3e2a-f897-47a8-8c32-50ff35b9ef8d,Ananya Chatterjee,remote_worker,green,2026-06-20T14:54:28.692361,2024-01-02,dining,McDonald's India,832.67,INR,rule,,,832,,,0.3,1
+018d0d02-60a5-47de-b1ae-b6fae77c255e,bbaacf94-f616-4d33-ab26-213b0ae7ab66,Sneha Ghosh,suburban_family,green,2026-06-20T14:54:28.692418,2024-01-02,entertainment,BookMyShow,502.7,INR,rule,,,502,,,0.18,1
+2c1776b1-95fc-410f-8172-6348267df04b,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.692446,2024-01-02,retail,Flipkart,2510.81,INR,rule,,,2510,,,0.22,1
+9c2a9b46-5d4a-4d37-9f9d-a80da6d2a266,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.692460,2024-01-02,retail,Amazon India,1103.12,INR,rule,,,1103,,,0.22,1
+e44552ba-df7c-47bc-8286-9028c6045abb,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.692475,2024-01-02,retail,Croma,2369.11,INR,rule,,,2369,,,0.22,1
+3892b64a-05ae-4e85-9074-feafc23355c7,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.692538,2024-01-02,flights,Air India,5113.29,INR,rule,,,25566,,,0.25,1
+5db6caa5-7e89-415c-ab58-b4b69de415f8,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.692552,2024-01-02,groceries,Blinkit,971.6,INR,rule,,,971,,,0.25,1
+0c86968d-5bca-4ca9-b325-c264904c57bc,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.692565,2024-01-02,groceries,Blinkit,1038.47,INR,rule,,,1038,,,0.25,1
+c7fdf54f-0c88-45a5-82f3-f0c75c82bb5d,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.692580,2024-01-02,hotels,Leela Palace,7392.34,INR,rule,,,36961,,,0.25,1
+3e6479d2-a83d-4d66-af1d-8714963e799d,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.692611,2024-01-02,hotels,OYO,2665.67,INR,rule,,,13328,,,0.25,1
+6f3e6f79-c3de-4450-be09-b684bc01a762,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.692634,2024-01-02,transit,IRCTC,1135.87,INR,rule,,,1135,,,0.25,1
+a8ae9211-bf3d-482e-92c7-4bd1fe0cff99,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.692757,2024-01-02,groceries,DMart,851.0,INR,rule,,,851,,,0.27,1
+9f5923ee-cc30-49f9-b5ca-d917d2ad9f48,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.692858,2024-01-02,dining,Haldiram's,3595.52,INR,rule,,,10786,,,0.27,1
+534dc6c8-5c2a-4103-a512-bfd29e621305,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.692909,2024-01-02,dining,Zomato Dining,2042.89,INR,rule,,,6128,,,0.27,1
+e94b286d-dded-452b-9552-be94e730404c,4f0eed43-e326-4b02-98b9-a7c0f53b04e5,Rahul Varma,young_professional,gold,2026-06-20T14:54:28.692963,2024-01-02,entertainment,Hotstar,266.67,INR,rule,,,266,,,0.21,1
+b5403541-f5a7-4f6b-bfda-b164a1606f3c,58a8e8ad-0980-4920-a798-1a00448000ed,Geeta Trivedi,side_hustler,green,2026-06-20T14:54:28.692994,2024-01-02,transit,IRCTC,266.6,INR,rule,,,799,,,0.33,1
+f6eaa1f1-2158-40ab-a443-f8a8c3510129,dbb6d036-3997-4e70-8677-8096b01668c2,Prateek Das,young_professional,gold,2026-06-20T14:54:28.693024,2024-01-02,entertainment,PVR Cinemas,140.95,INR,rule,,,140,,,0.13,1
+6740c4d0-0381-48ac-9407-a1b6c9beb0a4,dbb6d036-3997-4e70-8677-8096b01668c2,Prateek Das,young_professional,gold,2026-06-20T14:54:28.693039,2024-01-02,dining,Zomato Dining,196.35,INR,rule,,,785,,,0.13,1
+dad30bc9-c20a-4c89-809f-a731eef5a0dd,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.693076,2024-01-02,dining,Zomato Dining,1312.95,INR,rule,,,5251,,,0.17,1
+79723d6c-699d-4738-a08b-7b1498ae55f3,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.693091,2024-01-02,retail,Amazon India,2706.0,INR,rule,,,2706,,,0.17,1
+51a4ff08-7631-4e02-94d2-7bf42b517d82,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.693131,2024-01-02,retail,Nykaa,2553.36,INR,rule,,,2553,,,0.17,1
+e7952925-0b18-4bbd-89d4-f3dde0d680f9,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.693147,2024-01-02,retail,Reliance Digital,2617.34,INR,rule,,,2617,,,0.17,1
+2a071600-6927-468c-96a5-328dedca9229,a96a0875-8836-4c36-9e52-56c4931460da,Tanvi Rao,budget_conscious,green,2026-06-20T14:54:28.693203,2024-01-02,transit,Uber India,104.97,INR,rule,,,314,,,0.36,1
+7d19cb9b-8f07-4c63-89c5-14b4addb7580,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.693231,2024-01-02,entertainment,Amazon Prime,2232.0,INR,rule,,,2232,,,0.76,1
+d27334cb-5e25-4952-9960-54b14d7be2d7,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.693269,2024-01-02,flights,Vistara,6223.92,INR,rule,,,31119,,,0.76,1
+8d4f57f4-bc91-4105-b82c-4b2aef738d7a,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.693302,2024-01-02,entertainment,Hotstar,1785.6,INR,rule,,,1785,,,0.76,1
+62df9580-99fd-4d1b-bcff-09ab4741d5c2,b6f444b7-d0e5-4da3-a412-a491a55a2970,Abhishek Banerjee,budget_conscious,green,2026-06-20T14:54:28.693357,2024-01-02,groceries,Big Bazaar,340.16,INR,rule,,,340,,,0.35,1
+489414e3-b2c8-413e-bdd9-acb1e5e4b75b,b6f444b7-d0e5-4da3-a412-a491a55a2970,Abhishek Banerjee,budget_conscious,green,2026-06-20T14:54:28.693372,2024-01-02,groceries,Blinkit,601.15,INR,rule,,,601,,,0.35,1
+924e30fd-fb5d-4fc3-97c3-a5d536955d12,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.693410,2024-01-02,retail,Reliance Digital,1341.65,INR,rule,,,1341,,,0.05,1
+e8504162-6bd0-49be-993b-edb622d24c5a,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.693423,2024-01-02,groceries,Big Bazaar,466.64,INR,rule,,,1866,,,0.05,1
+7b409ce1-167c-41d5-9a6b-261c32325ca4,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.693436,2024-01-02,groceries,Big Bazaar,454.86,INR,rule,,,1819,,,0.05,1
+f345de77-3342-4a66-b72a-979bef574217,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.693448,2024-01-02,entertainment,Hotstar,1137.39,INR,rule,,,1137,,,0.05,1
+4a4f0a66-6ec3-496a-a4df-e74be65af074,a44e8d2e-895f-42af-a2e3-96be99ec7190,Meera Das,retiree,gold,2026-06-20T14:54:28.693503,2024-01-02,groceries,Big Bazaar,282.15,INR,rule,,,1128,,,0.29,1
+4abd441d-77d3-4b7b-a284-6b441c4888cf,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.693552,2024-01-02,hotels,Lemon Tree,1472.39,INR,rule,,,1472,,,0.18,1
+6735d38e-1225-4d35-8b8c-381f64e28028,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.693569,2024-01-02,retail,Croma,637.0,INR,rule,,,637,,,0.18,1
+b31d4761-18e1-4bff-8cb9-361d230afa23,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.693582,2024-01-02,groceries,Blinkit,300.3,INR,rule,,,1201,,,0.18,1
+52bec0af-23b4-4b80-83f1-2ba9aeb839db,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.693612,2024-01-02,hotels,Oberoi Hotels,2260.44,INR,rule,,,2260,,,0.18,1
+8d999456-e31f-43f8-9e07-7793ea07e7d8,8cafc291-c82b-4f1c-9318-ca7d33490eed,Arya Mukherjee,suburban_family,gold,2026-06-20T14:54:28.693667,2024-01-02,fuel,Essar Oil,451.5,INR,rule,,,451,,,0.28,1
+ca179fe0-2c6d-45bc-a157-995a3b3db5fc,8cafc291-c82b-4f1c-9318-ca7d33490eed,Arya Mukherjee,suburban_family,gold,2026-06-20T14:54:28.693698,2024-01-02,retail,Reliance Digital,602.0,INR,rule,,,602,,,0.28,1
+335368a1-13d2-46da-8a2f-9a929f5014c0,8cafc291-c82b-4f1c-9318-ca7d33490eed,Arya Mukherjee,suburban_family,gold,2026-06-20T14:54:28.693726,2024-01-02,retail,Reliance Digital,602.0,INR,rule,,,602,,,0.28,1
+353e3c8a-338d-4dcd-a858-fa6db8584848,4283d912-304a-4fd1-98e7-98c71574d089,Dhruv Das,retiree,gold,2026-06-20T14:54:28.693769,2024-01-02,dining,Barbeque Nation,430.4,INR,rule,,,1721,,,0.38,1
+7a6f1d7f-3c79-4749-a8ef-61054f135986,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.693813,2024-01-02,hotels,Leela Palace,4078.07,INR,rule,,,20390,,,0.21,1
+a1fc7d93-3e80-429d-aca7-4698654c1697,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.693855,2024-01-02,hotels,Taj Hotels,2609.29,INR,rule,,,13046,,,0.21,1
+80ae11d3-55f3-4712-ac96-4610ee90560d,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.693886,2024-01-02,hotels,ITC Hotels,1383.78,INR,rule,,,6918,,,0.21,1
+080bd6fa-e243-4fd7-a952-37fefe34417e,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.693900,2024-01-02,transit,Ola,1185.11,INR,rule,,,1185,,,0.21,1
+2b1aae65-70b3-4a9a-9182-75b7dd9c1a95,acb85ba6-dceb-43df-9859-4bdf95a86136,Sneha Yadav,retiree,green,2026-06-20T14:54:28.693952,2024-01-02,dining,Zomato Dining,160.65,INR,rule,,,160,,,0.47,1
+504b94b5-1697-485f-a661-c6568eb2c844,cb3bd3ee-3e71-4ac1-8ceb-16afe5ed17d4,Suresh Verma,retiree,gold,2026-06-20T14:54:28.693979,2024-01-02,dining,Haldiram's,178.5,INR,rule,,,714,,,0.3,1
+37836db1-1d32-4f92-b04b-81c205d47e28,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.694008,2024-01-02,groceries,DMart,424.54,INR,rule,,,424,,,0.23,1
+79aa62b6-6d0b-45a4-8459-1f35ea9867d8,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.694039,2024-01-02,flights,SpiceJet,3417.53,INR,rule,,,17087,,,0.23,1
+f65fc5a7-5863-4372-8d51-8ff89d4b17c8,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.694067,2024-01-02,dining,Barbeque Nation,4983.81,INR,rule,,,14951,,,0.23,1
+0d809ea6-78c2-46c5-8942-28b06bd5543c,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.694111,2024-01-02,entertainment,PVR Cinemas,279.27,INR,rule,,,279,,,0.24,1
+2539c1ff-4df7-49d0-a9bb-eef5fba3d984,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.694124,2024-01-02,dining,Cafe Coffee Day,1092.75,INR,rule,,,4371,,,0.24,1
+213f47a3-53ad-499b-9641-0fbfc4f3f521,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.694137,2024-01-02,dining,Social,1327.45,INR,rule,,,5309,,,0.24,1
+4c7ee0d7-749d-42c4-a30c-051c4bfe1f37,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.694165,2024-01-02,groceries,DMart,374.42,INR,rule,,,1497,,,0.24,1
+ad87a48e-0efe-4dbb-8ffd-986ef0dc7382,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.694218,2024-01-02,fuel,Essar Oil,488.25,INR,rule,,,488,,,0.14,1
+a1b051cb-3ec7-4e2c-9753-d06c610a2a91,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.694231,2024-01-02,transit,Delhi Metro,648.67,INR,rule,,,1946,,,0.14,1
+c4a7b6dd-106f-4ea2-bd7f-b0d8054afe2c,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.694244,2024-01-02,hotels,Taj Hotels,2438.46,INR,rule,,,2438,,,0.14,1
+9ea5929f-138a-4d49-be66-b8c8f62af202,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.694256,2024-01-02,retail,Myntra,2063.65,INR,rule,,,2063,,,0.14,1
+68bf0176-3d7b-4590-92f1-f97540e94c6c,7d47b85f-bd09-4d44-ac44-85de1d8edda5,Aditi Varma,young_professional,gold,2026-06-20T14:54:28.694305,2024-01-02,entertainment,Amazon Prime,217.8,INR,rule,,,217,,,0.2,1
+90b84c74-72cd-423a-bcff-5fb49dea2567,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.694331,2024-01-02,dining,McDonald's India,5171.25,INR,rule,,,15513,,,0.03,1
+eef82d7c-2312-479b-9c01-69f71a9b993c,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.694344,2024-01-02,transit,IRCTC,1173.86,INR,rule,,,1173,,,0.03,1
+1625cc96-a4f1-4f2b-a483-02de08896a6b,c78cfeaf-a0ab-4493-9346-14ebdec600fb,Arya Sharma,young_professional,gold,2026-06-20T14:54:28.697833,2024-01-03,hotels,OYO,821.1,INR,rule,,,821,,,0.3,2
+8eb1ca65-5948-4342-be99-52d3d48fd703,c78cfeaf-a0ab-4493-9346-14ebdec600fb,Arya Sharma,young_professional,gold,2026-06-20T14:54:28.697863,2024-01-03,fuel,BPCL,446.25,INR,rule,,,446,,,0.3,2
+11054432-6183-4eec-bef0-ac933a8d92dd,e6141466-cf83-4a87-bfb7-75ab2d05831f,Riya Bose,budget_conscious,green,2026-06-20T14:54:28.697935,2024-01-03,retail,Nykaa,685.3,INR,rule,,,685,,,0.22,2
+351f45a0-bff9-42f4-8330-4a5e9d4c582f,e6141466-cf83-4a87-bfb7-75ab2d05831f,Riya Bose,budget_conscious,green,2026-06-20T14:54:28.697954,2024-01-03,transit,Mumbai Metro,237.28,INR,rule,,,711,,,0.22,2
+cfd2a69e-a863-415e-b77e-f59c3840503b,669fb8a3-f7d6-45fe-b3c6-5b9d9a31d105,Vishal Mishra,suburban_family,gold,2026-06-20T14:54:28.697997,2024-01-03,transit,Ola,88.86,INR,rule,,,88,,,0.24,2
+94d7b4c7-69f1-48f3-a8fd-c392bea4d3bc,669fb8a3-f7d6-45fe-b3c6-5b9d9a31d105,Vishal Mishra,suburban_family,gold,2026-06-20T14:54:28.698059,2024-01-03,retail,Croma,616.0,INR,rule,,,616,,,0.24,2
+0bb8f4a7-69a1-4f86-8973-153efa1b67c9,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.698104,2024-01-03,hotels,Leela Palace,2076.21,INR,rule,,,8304,,,0.23,2
+4d1bcdb2-9d1a-4add-aa05-1bb7f28afc6b,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.698122,2024-01-03,transit,Rapido,369.8,INR,rule,,,739,,,0.23,2
+9a2fa3c6-851d-4f38-b4dd-b5faafbb0ed3,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.698164,2024-01-03,flights,Akasa Air,3186.0,INR,rule,,,12744,,,0.23,2
+3e3da217-a230-4e78-844a-a5a5a83160a2,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.698198,2024-01-03,flights,SpiceJet,2548.8,INR,rule,,,10195,,,0.23,2
+cb7ce988-f63f-4fb5-a3a1-234047ae0872,a0f6d673-84d5-417c-895b-17fc92e24323,Gaurav Dixit,young_professional,gold,2026-06-20T14:54:28.698259,2024-01-03,entertainment,BookMyShow,164.97,INR,rule,,,164,,,0.64,2
+3bd78aef-5785-46d2-bf2a-8f3894623683,a0f6d673-84d5-417c-895b-17fc92e24323,Gaurav Dixit,young_professional,gold,2026-06-20T14:54:28.698274,2024-01-03,dining,Haldiram's,146.15,INR,rule,,,584,,,0.64,2
+5e06c73d-92ce-461f-a536-402889c5f1ad,f6fb88ce-49fc-419a-8a3c-231d9d8042f4,Dhruv Chatterjee,suburban_family,gold,2026-06-20T14:54:28.698312,2024-01-03,groceries,Reliance Fresh,305.47,INR,rule,,,1221,,,0.39,2
+3f7ae834-fee5-458a-a5a6-1ac65fc0528d,f6fb88ce-49fc-419a-8a3c-231d9d8042f4,Dhruv Chatterjee,suburban_family,gold,2026-06-20T14:54:28.698326,2024-01-03,hotels,Leela Palace,1888.53,INR,rule,,,1888,,,0.39,2
+e482d4b3-770d-41df-a053-88a221cecba0,f6fb88ce-49fc-419a-8a3c-231d9d8042f4,Dhruv Chatterjee,suburban_family,gold,2026-06-20T14:54:28.698340,2024-01-03,groceries,Zepto,392.12,INR,rule,,,1568,,,0.39,2
+a66e301f-587a-40c1-83d2-88a847225a31,f6fb88ce-49fc-419a-8a3c-231d9d8042f4,Dhruv Chatterjee,suburban_family,gold,2026-06-20T14:54:28.698352,2024-01-03,groceries,DMart,293.76,INR,rule,,,1175,,,0.39,2
+a3d91f74-c6b9-4c04-98d6-9c43010db508,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.698431,2024-01-03,dining,Haldiram's,985.43,INR,rule,,,3941,,,0.1,2
+cb839308-4707-4649-a0fb-507e992c8236,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.698461,2024-01-03,entertainment,Spotify,534.66,INR,rule,,,534,,,0.1,2
+9d2022fd-e3ff-44bf-976f-f60f510096f5,5b2fd184-60fc-44a5-b384-58eb192be81e,Pooja Yadav,retiree,green,2026-06-20T14:54:28.698512,2024-01-03,fuel,Indian Oil,485.63,INR,rule,,,485,,,0.15,2
+6b5b9c92-b9b1-4680-a043-804494a62d00,5b2fd184-60fc-44a5-b384-58eb192be81e,Pooja Yadav,retiree,green,2026-06-20T14:54:28.698527,2024-01-03,fuel,Essar Oil,485.63,INR,rule,,,485,,,0.15,2
+c97d8187-64b4-4329-af28-41b753e3da1b,5b2fd184-60fc-44a5-b384-58eb192be81e,Pooja Yadav,retiree,green,2026-06-20T14:54:28.698540,2024-01-03,flights,AirAsia India,3330.0,INR,rule,,,3330,,,0.15,2
+680cf36e-239b-47fd-a13c-39e06d776b33,41822033-490d-4c34-ba42-8da11131a3e6,Sneha Shukla,side_hustler,green,2026-06-20T14:54:28.698586,2024-01-03,groceries,Nature's Basket,670.31,INR,rule,,,670,,,0.31,2
+f269b452-6dd9-4dfd-bf34-475a14d0cec6,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.698647,2024-01-03,hotels,Taj Hotels,2101.43,INR,rule,,,10507,,,0.42,2
+85809faf-9ede-43cb-b546-4bd961f3e817,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.698675,2024-01-03,fuel,Shell India,615.39,INR,rule,,,615,,,0.42,2
+2a5a67ec-7f15-460e-9b87-ec6de8e21aea,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.698708,2024-01-03,hotels,ITC Hotels,1339.07,INR,rule,,,6695,,,0.42,2
+9355f974-5f9f-4fa4-b8da-45410948810f,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.698736,2024-01-03,hotels,Lemon Tree,2198.99,INR,rule,,,10994,,,0.42,2
+3c0fee82-ad33-427f-a95c-e6577bbeefa8,af19645d-b405-4f6e-8164-97acc2d5c7ad,Siddharth Singh,urban_foodie,gold,2026-06-20T14:54:28.698811,2024-01-03,dining,Haldiram's,666.07,INR,rule,,,2664,,,0.8,2
+c6318161-ce42-4fc0-bc7e-2eddb25069ce,7c768202-fe8f-48eb-9967-0487fb0fe4cd,Suresh Kumar,budget_conscious,green,2026-06-20T14:54:28.698840,2024-01-03,fuel,Essar Oil,501.38,INR,rule,,,501,,,0.09,2
+ee0fcd01-936d-4501-836b-4db22f00b5a4,7c768202-fe8f-48eb-9967-0487fb0fe4cd,Suresh Kumar,budget_conscious,green,2026-06-20T14:54:28.698854,2024-01-03,fuel,HPCL,501.38,INR,rule,,,501,,,0.09,2
+097c746b-72ce-4e5d-bc9a-97c0de043b05,92e995fa-c94e-43d6-aad8-5a984d53a9cd,Arya Ghosh,urban_foodie,gold,2026-06-20T14:54:28.698888,2024-01-03,entertainment,Spotify,490.05,INR,rule,,,490,,,0.24,2
+1ec465cc-4a6e-49fa-b7a2-952348e0eaa7,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.698941,2024-01-03,retail,Flipkart,1097.62,INR,rule,,,1097,,,0.45,2
+c810499a-9440-4543-85e7-72d3126bd2e1,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.698955,2024-01-03,groceries,Big Bazaar,1314.7,INR,rule,,,5258,,,0.45,2
+9e3c4535-3613-4bb9-9b31-413229367bcf,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.698968,2024-01-03,hotels,OYO,748.65,INR,rule,,,748,,,0.45,2
+e9f1319c-3088-4fb3-9d1b-0c149e18a4c4,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.698980,2024-01-03,groceries,Nature's Basket,1957.9,INR,rule,,,7831,,,0.45,2
+5c84df5c-03b3-49ea-998a-f48359e3a317,25ae312e-4e51-4342-a98b-62fdcdad1017,Akash Tiwari,budget_conscious,green,2026-06-20T14:54:28.699043,2024-01-03,retail,Nykaa,639.1,INR,rule,,,639,,,0.34,2
+89d15707-015c-46b1-b0ad-384478e9f75c,25ae312e-4e51-4342-a98b-62fdcdad1017,Akash Tiwari,budget_conscious,green,2026-06-20T14:54:28.699056,2024-01-03,groceries,Nature's Basket,652.38,INR,rule,,,652,,,0.34,2
+fe7f2171-9bad-4529-b292-6acb7ad2d946,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.699089,2024-01-03,entertainment,Spotify,2844.0,INR,rule,,,2844,,,0.42,2
+936bf209-a659-44fb-8ea0-f8ee86e7349c,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.699136,2024-01-03,fuel,HPCL,469.88,INR,rule,,,469,,,0.21,2
+8fa314e3-a2ba-41ce-9e30-24748a6510bc,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.699164,2024-01-03,fuel,Shell India,706.13,INR,rule,,,706,,,0.21,2
+18d3a0c8-9b0b-4415-b321-247ede93d1c8,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.699178,2024-01-03,dining,Barbeque Nation,659.72,INR,rule,,,659,,,0.21,2
+5c557446-bf59-403d-a2e2-eb66fc88e387,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.699190,2024-01-03,transit,Mumbai Metro,408.11,INR,rule,,,1224,,,0.21,2
+6aa1a225-1370-4fd5-8047-e93de14e64ab,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.699241,2024-01-03,dining,McDonald's India,4200.0,INR,rule,,,12600,,,0.4,2
+aa00f1ed-2164-4925-8a05-8897b3765e80,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.699272,2024-01-03,flights,IndiGo,4028.01,INR,rule,,,20140,,,0.4,2
+59551c3d-dd6d-4404-9a95-312932a221a9,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.699300,2024-01-03,hotels,Leela Palace,8275.03,INR,rule,,,41375,,,0.4,2
+ee7f715d-c115-42d5-85dc-5ce0784da806,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.699344,2024-01-03,transit,Uber India,771.64,INR,rule,,,771,,,0.14,2
+a8e524eb-86a3-4571-a061-292ced6916b1,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.699357,2024-01-03,groceries,Zepto,722.49,INR,rule,,,722,,,0.14,2
+5e1e0145-092f-405f-a5b7-00017fc2bf95,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.699370,2024-01-03,hotels,Oberoi Hotels,5917.31,INR,rule,,,29586,,,0.14,2
+2777395c-1f48-48a4-a718-693d2d0e1388,36e17ebe-26cc-4aae-9bd5-6b6bdcfbcdd8,Sachin Menon,side_hustler,business,2026-06-20T14:54:28.699411,2024-01-03,groceries,DMart,417.13,INR,rule,,,834,,,0.41,2
+73cf9b9f-5da1-458e-9e3c-8e21db0c5879,36e17ebe-26cc-4aae-9bd5-6b6bdcfbcdd8,Sachin Menon,side_hustler,business,2026-06-20T14:54:28.699424,2024-01-03,retail,Nykaa,703.95,INR,rule,,,1407,,,0.41,2
+a8a33ca5-4b46-4cc7-8948-22ce10afbff9,36e17ebe-26cc-4aae-9bd5-6b6bdcfbcdd8,Sachin Menon,side_hustler,business,2026-06-20T14:54:28.699437,2024-01-03,retail,Croma,567.95,INR,rule,,,1135,,,0.41,2
+e7e5975d-673d-4e85-afe5-e7bb2c204f0c,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.699503,2024-01-03,dining,Social,1232.18,INR,rule,,,1232,,,0.36,2
+7b250758-34a9-478f-a225-ea0546c42f6e,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.699532,2024-01-03,dining,Cafe Coffee Day,800.17,INR,rule,,,800,,,0.36,2
+210d659b-c75d-4bc9-8f35-7e41013b627e,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.699546,2024-01-03,retail,Amazon India,618.7,INR,rule,,,618,,,0.36,2
+08448aa7-85c4-4fa4-a45b-a7b97fdf942f,b55a3139-d13d-4757-8554-a9cd2846d584,Harsh Saxena,side_hustler,business,2026-06-20T14:54:28.699607,2024-01-03,fuel,HPCL,485.63,INR,rule,,,971,,,0.15,2
+c7e99d93-f0cb-44b3-adeb-cbfcd45e6bbb,b55a3139-d13d-4757-8554-a9cd2846d584,Harsh Saxena,side_hustler,business,2026-06-20T14:54:28.699662,2024-01-03,flights,Vistara,4662.0,INR,rule,,,18648,,,0.15,2
+a2e4d902-7889-499e-819c-157708bd9a13,52defea3-971f-478e-a136-afbac5afceb9,Aditya Yadav,urban_foodie,gold,2026-06-20T14:54:28.699754,2024-01-03,dining,McDonald's India,477.68,INR,rule,,,1910,,,0.67,2
+19efa7d8-b433-4c8b-8b3a-ab7443bed435,52defea3-971f-478e-a136-afbac5afceb9,Aditya Yadav,urban_foodie,gold,2026-06-20T14:54:28.699775,2024-01-03,fuel,Reliance Petroleum,349.12,INR,rule,,,349,,,0.67,2
+d62203bb-75a8-42f6-98a8-05ade1b3d8bd,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.699848,2024-01-03,transit,Mumbai Metro,1158.63,INR,rule,,,1158,,,0.27,2
+d2d5d4fc-f61f-4560-bb35-4c5f9a6ff24d,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.699864,2024-01-03,transit,Uber India,575.98,INR,rule,,,575,,,0.27,2
+053253c8-526c-4b00-ba5f-3a7ca315a31e,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.699902,2024-01-03,groceries,Blinkit,2936.96,INR,rule,,,2936,,,0.05,2
+e54212dd-2575-43b2-8bc9-413c707476e7,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.699916,2024-01-03,groceries,Reliance Fresh,2973.41,INR,rule,,,2973,,,0.05,2
+530b4268-12e2-4717-b57e-7e2237f3ead0,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.699958,2024-01-03,hotels,ITC Hotels,14198.43,INR,rule,,,70992,,,0.05,2
+a5204700-82e6-4135-ba54-0fcfab605aad,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.699992,2024-01-03,retail,Nykaa,20078.54,INR,rule,,,20078,,,0.05,2
+f05a5abb-b589-4832-9712-1bd98b15ec8c,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.700058,2024-01-03,flights,Akasa Air,5996.15,INR,rule,,,29980,,,0.05,2
+e06b2e97-2215-43af-b083-19425198631d,f23f3e2a-f897-47a8-8c32-50ff35b9ef8d,Ananya Chatterjee,remote_worker,green,2026-06-20T14:54:28.700157,2024-01-03,entertainment,Spotify,1603.44,INR,rule,,,1603,,,0.3,2
+f5202931-eac5-436b-9d78-2ed0efb80e70,bbaacf94-f616-4d33-ab26-213b0ae7ab66,Sneha Ghosh,suburban_family,green,2026-06-20T14:54:28.700186,2024-01-03,groceries,Big Bazaar,1129.91,INR,rule,,,1129,,,0.18,2
+87b464ae-06c2-4bea-90c7-e2f381fb44ac,bbaacf94-f616-4d33-ab26-213b0ae7ab66,Sneha Ghosh,suburban_family,green,2026-06-20T14:54:28.700200,2024-01-03,fuel,BPCL,477.75,INR,rule,,,477,,,0.18,2
+d86b7d50-6861-404d-beca-302ade4a6c21,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.700234,2024-01-03,retail,Amazon India,2354.14,INR,rule,,,2354,,,0.22,2
+f5172869-6b9b-4d76-8f78-7682e6c1f9ed,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.700259,2024-01-03,hotels,Lemon Tree,2476.06,INR,rule,,,12380,,,0.25,2
+f250418e-6fa8-416a-975b-b15f7cb862f9,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.700302,2024-01-03,dining,Barbeque Nation,3115.16,INR,rule,,,9345,,,0.25,2
+96bd0b26-4c06-4cfa-8b17-f9db761d25aa,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.700339,2024-01-03,entertainment,Spotify,937.76,INR,rule,,,937,,,0.27,2
+2533c6a7-18d4-4af1-83e5-833bc50ce484,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.700419,2024-01-03,flights,Vistara,5753.58,INR,rule,,,28767,,,0.27,2
+02478fe5-046d-4aaa-971a-f5922829d3ec,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.700433,2024-01-03,groceries,Zepto,604.34,INR,rule,,,604,,,0.27,2
+9b724388-0c41-4502-a3db-926e22f11a07,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.700446,2024-01-03,retail,Myntra,1375.06,INR,rule,,,1375,,,0.27,2
+ed2ccd49-8acf-4d27-8e4c-90e8d743bc80,4f0eed43-e326-4b02-98b9-a7c0f53b04e5,Rahul Varma,young_professional,gold,2026-06-20T14:54:28.700503,2024-01-03,entertainment,Amazon Prime,148.76,INR,rule,,,148,,,0.21,2
+16ddcaa9-6027-4cff-92a5-eda8b36de707,58a8e8ad-0980-4920-a798-1a00448000ed,Geeta Trivedi,side_hustler,green,2026-06-20T14:54:28.700529,2024-01-03,transit,IRCTC,417.85,INR,rule,,,1253,,,0.33,2
+cb6387f3-f55d-4c1c-8df8-389ef48075d8,58a8e8ad-0980-4920-a798-1a00448000ed,Geeta Trivedi,side_hustler,green,2026-06-20T14:54:28.700542,2024-01-03,transit,Rapido,200.53,INR,rule,,,601,,,0.33,2
+863bed79-40f9-4942-98cd-fdbcf462be64,58a8e8ad-0980-4920-a798-1a00448000ed,Geeta Trivedi,side_hustler,green,2026-06-20T14:54:28.700554,2024-01-03,retail,Myntra,584.5,INR,rule,,,584,,,0.33,2
+cfacd8db-4017-4588-85cd-fbfced46efc9,58a8e8ad-0980-4920-a798-1a00448000ed,Geeta Trivedi,side_hustler,green,2026-06-20T14:54:28.700567,2024-01-03,retail,Reliance Digital,584.5,INR,rule,,,584,,,0.33,2
+5e306452-0852-4ec2-8042-0c61bae14f3b,dbb6d036-3997-4e70-8677-8096b01668c2,Prateek Das,young_professional,gold,2026-06-20T14:54:28.700655,2024-01-03,groceries,Nature's Basket,401.12,INR,rule,,,1604,,,0.13,2
+42b8f051-0159-4d88-8574-c3781db3eab0,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.700689,2024-01-03,retail,Reliance Digital,2138.64,INR,rule,,,2138,,,0.17,2
+339589fb-abd8-444b-b8f4-04d070510cd0,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.700704,2024-01-03,retail,Nykaa,2646.8,INR,rule,,,2646,,,0.17,2
+1e0de40d-8d32-4d71-bf16-9fb5ea7cc095,a96a0875-8836-4c36-9e52-56c4931460da,Tanvi Rao,budget_conscious,green,2026-06-20T14:54:28.700742,2024-01-03,retail,Myntra,574.0,INR,rule,,,574,,,0.36,2
+c32b45ef-c59d-4d51-bf72-0cdd0c91803a,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.700769,2024-01-03,entertainment,Amazon Prime,2232.0,INR,rule,,,2232,,,0.76,2
+5f8ef166-810f-4574-9b9e-3cefafb8ef44,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.700822,2024-01-03,hotels,Oberoi Hotels,11596.39,INR,rule,,,57981,,,0.76,2
+295fa51e-4549-44f5-b2f4-0b9de7ab7a44,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.700859,2024-01-03,dining,Cafe Coffee Day,3255.0,INR,rule,,,9765,,,0.76,2
+0ccaedb4-0325-436e-92fd-90ee9ded9988,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.700892,2024-01-03,hotels,Lemon Tree,3256.21,INR,rule,,,16281,,,0.76,2
+0d3a0b2a-4a11-470a-891a-ca3c7d08c7e9,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.700924,2024-01-03,flights,Air India,9731.91,INR,rule,,,48659,,,0.76,2
+e0ff723f-bbe1-4aeb-94f2-71dd29d51bc4,b6f444b7-d0e5-4da3-a412-a491a55a2970,Abhishek Banerjee,budget_conscious,green,2026-06-20T14:54:28.700990,2024-01-03,groceries,Zepto,245.03,INR,rule,,,245,,,0.35,2
+27718182-cfc9-48b0-a129-9325bcd883e2,b6f444b7-d0e5-4da3-a412-a491a55a2970,Abhishek Banerjee,budget_conscious,green,2026-06-20T14:54:28.701005,2024-01-03,groceries,Blinkit,326.71,INR,rule,,,326,,,0.35,2
+ff46d196-69dd-47d3-9060-6bec11931101,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.701041,2024-01-03,entertainment,Hotstar,470.91,INR,rule,,,470,,,0.05,2
+997b0b8c-b9de-4c23-9228-50277fa6ca3f,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.701057,2024-01-03,groceries,Blinkit,724.81,INR,rule,,,2899,,,0.05,2
+383eca58-887c-4d48-b1b0-55beedb1e2f9,a44e8d2e-895f-42af-a2e3-96be99ec7190,Meera Das,retiree,gold,2026-06-20T14:54:28.701092,2024-01-03,dining,Social,265.82,INR,rule,,,1063,,,0.29,2
+932dcd3c-6617-4666-ad5b-0cc467d53931,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.701141,2024-01-03,flights,SpiceJet,2620.8,INR,rule,,,7862,,,0.18,2
+6690f331-a27f-4b69-b6fc-d5800c075061,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.701155,2024-01-03,entertainment,Spotify,180.33,INR,rule,,,180,,,0.18,2
+f6140d96-5447-4dc2-88b9-171a21ccedc4,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.701169,2024-01-03,entertainment,Amazon Prime,278.3,INR,rule,,,278,,,0.18,2
+4fda4a50-7f3b-4a8c-a76c-3bc615db5ead,8cafc291-c82b-4f1c-9318-ca7d33490eed,Arya Mukherjee,suburban_family,gold,2026-06-20T14:54:28.701231,2024-01-03,retail,Nykaa,1049.56,INR,rule,,,1049,,,0.28,2
+ea64fafc-38b8-42cb-b98e-47a8ba0cd08f,8cafc291-c82b-4f1c-9318-ca7d33490eed,Arya Mukherjee,suburban_family,gold,2026-06-20T14:54:28.701246,2024-01-03,groceries,Zepto,996.16,INR,rule,,,3984,,,0.28,2
+b6c1f753-3a14-496f-bf59-e14150fc5d1d,4283d912-304a-4fd1-98e7-98c71574d089,Dhruv Das,retiree,gold,2026-06-20T14:54:28.701285,2024-01-03,retail,Croma,567.0,INR,rule,,,567,,,0.38,2
+7ee24cbe-a417-46d7-9aa9-e3ce45f4897a,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.701312,2024-01-03,retail,Nykaa,2615.65,INR,rule,,,2615,,,0.21,2
+d0ef6111-340b-4022-a918-98bee8218cae,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.701325,2024-01-03,fuel,Indian Oil,933.41,INR,rule,,,933,,,0.21,2
+9b9f01e4-3e72-4245-b485-a4d6014b9303,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.701358,2024-01-03,flights,SpiceJet,2577.6,INR,rule,,,12888,,,0.21,2
+dc9b5e81-61e0-47f5-bf44-c6276e6210fb,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.701371,2024-01-03,entertainment,PVR Cinemas,1074.5,INR,rule,,,1074,,,0.21,2
+443716aa-30bf-4516-8a8f-0e2572308612,acb85ba6-dceb-43df-9859-4bdf95a86136,Sneha Yadav,retiree,green,2026-06-20T14:54:28.701422,2024-01-03,dining,McDonald's India,160.65,INR,rule,,,160,,,0.47,2
+7cd0b324-d92a-4548-a7c0-e62fe834771b,cb3bd3ee-3e71-4ac1-8ceb-16afe5ed17d4,Suresh Verma,retiree,gold,2026-06-20T14:54:28.701449,2024-01-03,groceries,Zepto,252.45,INR,rule,,,1009,,,0.3,2
+a513197d-2802-49d5-9228-79f5b9feb58f,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.701475,2024-01-03,hotels,Oberoi Hotels,8374.04,INR,rule,,,41870,,,0.23,2
+f5d4088d-1363-462e-974f-f682b5a52a9f,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.701489,2024-01-03,hotels,Taj Hotels,9354.33,INR,rule,,,46771,,,0.23,2
+dbf681ca-ba22-4b08-9678-6af88e389c0e,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.701524,2024-01-03,flights,IndiGo,3186.0,INR,rule,,,15930,,,0.23,2
+a808ec4f-9a80-4b54-9a70-7ddd8003d77f,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.701561,2024-01-03,dining,Social,3573.88,INR,rule,,,10721,,,0.23,2
+c5d3f644-b819-4349-9d9e-a0ea98487830,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.701575,2024-01-03,groceries,Zepto,582.93,INR,rule,,,582,,,0.23,2
+f63cdb3d-600e-4081-948b-42b9b012e58e,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.701656,2024-01-03,flights,SpiceJet,2745.03,INR,rule,,,8235,,,0.24,2
+612464bf-51e2-4def-a42e-22c8af494b96,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.701673,2024-01-03,dining,Social,668.0,INR,rule,,,2672,,,0.24,2
+7b0cc203-8e2e-470e-a992-50daecf75858,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.701686,2024-01-03,retail,Croma,1482.47,INR,rule,,,1482,,,0.24,2
+6a987763-31b3-4527-9cef-c44179e10ef6,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.701730,2024-01-03,retail,Flipkart,2631.42,INR,rule,,,2631,,,0.14,2
+caa987f3-0f8a-461f-ae79-0b079efe2f08,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.701744,2024-01-03,dining,Haldiram's,2152.2,INR,rule,,,2152,,,0.14,2
+3a52bae5-c549-4dd3-ab67-fde179fe018f,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.701756,2024-01-03,retail,Reliance Digital,1688.81,INR,rule,,,1688,,,0.14,2
+885dc4cc-55f8-4a1b-af16-74bc21844aea,7d47b85f-bd09-4d44-ac44-85de1d8edda5,Aditi Varma,young_professional,gold,2026-06-20T14:54:28.701798,2024-01-03,entertainment,PVR Cinemas,421.6,INR,rule,,,421,,,0.2,2
+6eeebb77-c644-4989-ac90-9cf475e6084d,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.701824,2024-01-03,dining,Zomato Dining,4536.59,INR,rule,,,13609,,,0.03,2
+ce473945-b9d1-44d7-b33d-47360f95f4ee,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.701837,2024-01-03,dining,Zomato Dining,5171.25,INR,rule,,,15513,,,0.03,2
+305bfcdf-f10e-4e68-86ac-c2289e896735,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.701869,2024-01-03,hotels,OYO,3386.4,INR,rule,,,16932,,,0.03,2
+66aee509-f7c6-4c70-b939-4ad1cc3d7c88,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.701883,2024-01-03,dining,Cafe Coffee Day,5171.25,INR,rule,,,15513,,,0.03,2
+e2f9599b-30b7-4771-922c-2bd52551ef07,c78cfeaf-a0ab-4493-9346-14ebdec600fb,Arya Sharma,young_professional,gold,2026-06-20T14:54:28.704432,2024-01-04,transit,Mumbai Metro,308.36,INR,rule,,,308,,,0.3,3
+09d93a3e-9abc-496c-b941-26c0affffeac,c78cfeaf-a0ab-4493-9346-14ebdec600fb,Arya Sharma,young_professional,gold,2026-06-20T14:54:28.704456,2024-01-04,dining,Zomato Dining,481.02,INR,rule,,,1924,,,0.3,3
+5e4d611e-856c-4c26-8a8e-ce8e3ed7cc50,e6141466-cf83-4a87-bfb7-75ab2d05831f,Riya Bose,budget_conscious,green,2026-06-20T14:54:28.704513,2024-01-04,retail,Amazon India,623.0,INR,rule,,,623,,,0.22,3
+896812d2-ab08-4e1a-9b07-d70f40480f19,e6141466-cf83-4a87-bfb7-75ab2d05831f,Riya Bose,budget_conscious,green,2026-06-20T14:54:28.704528,2024-01-04,entertainment,Amazon Prime,202.65,INR,rule,,,202,,,0.22,3
+6a54bdec-93df-4da7-acb8-6e3839b7017e,669fb8a3-f7d6-45fe-b3c6-5b9d9a31d105,Vishal Mishra,suburban_family,gold,2026-06-20T14:54:28.704607,2024-01-04,retail,Amazon India,671.48,INR,rule,,,671,,,0.24,3
+cfb17ddb-ed20-43d3-88a7-b77ef7c074ec,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.704639,2024-01-04,fuel,Reliance Petroleum,464.62,INR,rule,,,929,,,0.23,3
+7deff2f5-1458-4bb8-98db-f0869a427543,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.704677,2024-01-04,dining,Cafe Coffee Day,2261.88,INR,rule,,,9047,,,0.23,3
+5fcfbd1d-a5d9-4f8f-ba4c-2b0b5b0271d5,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.704692,2024-01-04,entertainment,Netflix India,677.62,INR,rule,,,1355,,,0.23,3
+e09646ad-4db0-4dc6-9ce7-0c27d1ad3f44,a0f6d673-84d5-417c-895b-17fc92e24323,Gaurav Dixit,young_professional,gold,2026-06-20T14:54:28.704742,2024-01-04,dining,Cafe Coffee Day,192.05,INR,rule,,,768,,,0.64,3
+ab2ecb46-cd06-4cb1-8a8e-17df9be26f13,a0f6d673-84d5-417c-895b-17fc92e24323,Gaurav Dixit,young_professional,gold,2026-06-20T14:54:28.704758,2024-01-04,groceries,Zepto,231.69,INR,rule,,,926,,,0.64,3
+da10c9e4-5010-4cda-915e-41f162155f89,f6fb88ce-49fc-419a-8a3c-231d9d8042f4,Dhruv Chatterjee,suburban_family,gold,2026-06-20T14:54:28.704798,2024-01-04,fuel,Reliance Petroleum,422.62,INR,rule,,,422,,,0.39,3
+2593b095-d952-4b9a-b91d-3560ea1e0e2a,f6fb88ce-49fc-419a-8a3c-231d9d8042f4,Dhruv Chatterjee,suburban_family,gold,2026-06-20T14:54:28.704834,2024-01-04,retail,Amazon India,766.87,INR,rule,,,766,,,0.39,3
+766eb8ae-a3e4-4b61-aeeb-95cb2d5240de,f6fb88ce-49fc-419a-8a3c-231d9d8042f4,Dhruv Chatterjee,suburban_family,gold,2026-06-20T14:54:28.704848,2024-01-04,entertainment,PVR Cinemas,303.0,INR,rule,,,303,,,0.39,3
+6fb6ccdf-8bfc-4c42-bd29-02b90ddaf0ee,f6fb88ce-49fc-419a-8a3c-231d9d8042f4,Dhruv Chatterjee,suburban_family,gold,2026-06-20T14:54:28.704879,2024-01-04,retail,Reliance Digital,563.5,INR,rule,,,563,,,0.39,3
+68f47d27-b214-41a8-b39d-f6bdb05f3b01,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.704935,2024-01-04,hotels,Lemon Tree,1311.0,INR,rule,,,1311,,,0.1,3
+61c3c391-d7b8-4285-a44d-4d3bd3e64e9c,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.704967,2024-01-04,dining,Cafe Coffee Day,2127.25,INR,rule,,,8509,,,0.1,3
+95850f2a-6a69-40ba-861d-1844a66b9046,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.704982,2024-01-04,retail,Flipkart,665.0,INR,rule,,,665,,,0.1,3
+e5416ba5-cffb-44bd-9e75-c9eb0d741301,5b2fd184-60fc-44a5-b384-58eb192be81e,Pooja Yadav,retiree,green,2026-06-20T14:54:28.705027,2024-01-04,retail,Amazon India,647.5,INR,rule,,,647,,,0.15,3
+5dd16e3a-ff00-4203-b2f4-7d74e301988f,5b2fd184-60fc-44a5-b384-58eb192be81e,Pooja Yadav,retiree,green,2026-06-20T14:54:28.705040,2024-01-04,retail,Croma,647.5,INR,rule,,,647,,,0.15,3
+ef913331-22ee-41af-b571-9b13987822e9,41822033-490d-4c34-ba42-8da11131a3e6,Sneha Shukla,side_hustler,green,2026-06-20T14:54:28.705077,2024-01-04,transit,Uber India,455.03,INR,rule,,,1365,,,0.31,3
+3eccd589-28a3-4543-b18b-84809c5d4b18,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.705126,2024-01-04,hotels,ITC Hotels,1896.77,INR,rule,,,9483,,,0.42,3
+7bd6cb4d-7e60-4ad1-9618-733d8a12e7d2,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.705156,2024-01-04,hotels,Oberoi Hotels,3902.01,INR,rule,,,19510,,,0.42,3
+a2ac46be-362d-4b97-be54-5eb09fc044b4,af19645d-b405-4f6e-8164-97acc2d5c7ad,Siddharth Singh,urban_foodie,gold,2026-06-20T14:54:28.705196,2024-01-04,flights,AirAsia India,2160.0,INR,rule,,,6480,,,0.8,3
+59e177c4-81eb-4f19-9b1a-667ba6463dc0,af19645d-b405-4f6e-8164-97acc2d5c7ad,Siddharth Singh,urban_foodie,gold,2026-06-20T14:54:28.705209,2024-01-04,flights,IndiGo,2160.0,INR,rule,,,6480,,,0.8,3
+457fb9a8-e05b-4567-a85e-c0919ad5554d,7c768202-fe8f-48eb-9967-0487fb0fe4cd,Suresh Kumar,budget_conscious,green,2026-06-20T14:54:28.705245,2024-01-04,groceries,Zepto,283.63,INR,rule,,,283,,,0.09,3
+416297ac-6927-4dd7-a880-a438cca71814,7c768202-fe8f-48eb-9967-0487fb0fe4cd,Suresh Kumar,budget_conscious,green,2026-06-20T14:54:28.705259,2024-01-04,fuel,HPCL,501.38,INR,rule,,,501,,,0.09,3
+26115718-27e6-40f8-b780-6c43275668d0,92e995fa-c94e-43d6-aad8-5a984d53a9cd,Arya Ghosh,urban_foodie,gold,2026-06-20T14:54:28.705293,2024-01-04,entertainment,PVR Cinemas,693.53,INR,rule,,,693,,,0.24,3
+c170a008-02a9-4deb-8089-4e2abd64fac7,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.705319,2024-01-04,fuel,BPCL,635.55,INR,rule,,,635,,,0.45,3
+07909526-a9b7-4662-a91b-f120c4007e77,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.705351,2024-01-04,retail,Amazon India,996.45,INR,rule,,,996,,,0.45,3
+ddfec774-b179-4743-9643-c06045cfd72d,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.705382,2024-01-04,retail,Amazon India,1652.5,INR,rule,,,1652,,,0.45,3
+aa09b13d-d539-46fb-8339-08fe5d6d1b27,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.705397,2024-01-04,fuel,Essar Oil,406.88,INR,rule,,,406,,,0.45,3
+eecaf0ef-8437-4883-b315-20df83b003ff,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.705410,2024-01-04,flights,Air India,3348.0,INR,rule,,,10044,,,0.45,3
+b7aabe5f-fd91-4475-b269-debd18ce28d8,25ae312e-4e51-4342-a98b-62fdcdad1017,Akash Tiwari,budget_conscious,green,2026-06-20T14:54:28.705470,2024-01-04,groceries,DMart,290.38,INR,rule,,,290,,,0.34,3
+e4571acd-37d6-4ca8-b747-8517d19c58f1,25ae312e-4e51-4342-a98b-62fdcdad1017,Akash Tiwari,budget_conscious,green,2026-06-20T14:54:28.705483,2024-01-04,hotels,OYO,801.78,INR,rule,,,801,,,0.34,3
+7c721cde-f379-4a4b-a48e-7aeacd73b936,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.705584,2024-01-04,retail,Croma,14044.2,INR,rule,,,14044,,,0.42,3
+0cee0e5d-c53f-4022-88a8-66b0e3e4981f,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.705600,2024-01-04,dining,Zomato Dining,4147.5,INR,rule,,,12442,,,0.42,3
+83319ea0-0333-46cf-9f0a-2d409f7a6ac7,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.705615,2024-01-04,dining,Haldiram's,4147.5,INR,rule,,,12442,,,0.42,3
+8f579b2f-f92b-4ec3-98ba-a1eba4ab4239,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.705646,2024-01-04,retail,Amazon India,23437.21,INR,rule,,,23437,,,0.42,3
+3137aab0-f9a0-4b45-bbed-5564df4c20f4,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.705703,2024-01-04,dining,Zomato Dining,281.13,INR,rule,,,281,,,0.21,3
+7b1e1380-89cc-4302-aea8-baa09d434004,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.705717,2024-01-04,retail,Nykaa,689.15,INR,rule,,,689,,,0.21,3
+9ecca433-b5d1-4114-be88-a77585708c0e,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.705770,2024-01-04,retail,Reliance Digital,11400.22,INR,rule,,,11400,,,0.4,3
+b8866b4a-5855-48c1-aef3-e86be3a5fcd2,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.705784,2024-01-04,entertainment,BookMyShow,2880.0,INR,rule,,,2880,,,0.4,3
+dcb04cf7-0c1c-4cf9-beb6-6d6f726bc869,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.705812,2024-01-04,retail,Croma,8951.1,INR,rule,,,8951,,,0.4,3
+3f65384a-92e4-4eb6-bdec-dd3dc4128b85,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.705839,2024-01-04,retail,Myntra,5285.02,INR,rule,,,5285,,,0.4,3
+851d1ab4-1ed6-417b-8cc7-c63351542380,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.705906,2024-01-04,flights,SpiceJet,2678.4,INR,rule,,,13392,,,0.14,3
+96b3c73e-0096-4731-baa2-af7fe3de4bdd,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.705920,2024-01-04,transit,Uber India,745.18,INR,rule,,,745,,,0.14,3
+bfb73f3e-579a-497d-8bd0-36a763b5fca8,36e17ebe-26cc-4aae-9bd5-6b6bdcfbcdd8,Sachin Menon,side_hustler,business,2026-06-20T14:54:28.705954,2024-01-04,hotels,Lemon Tree,1097.1,INR,rule,,,4388,,,0.41,3
+61cee9d3-aa5d-4169-b065-8a1ef9b961bc,36e17ebe-26cc-4aae-9bd5-6b6bdcfbcdd8,Sachin Menon,side_hustler,business,2026-06-20T14:54:28.705967,2024-01-04,dining,Social,585.16,INR,rule,,,2340,,,0.41,3
+38f9f737-d833-4be1-bf7f-0116edb594e0,36e17ebe-26cc-4aae-9bd5-6b6bdcfbcdd8,Sachin Menon,side_hustler,business,2026-06-20T14:54:28.705981,2024-01-04,retail,Reliance Digital,556.5,INR,rule,,,1113,,,0.41,3
+915d33a5-5af1-4e89-8072-c82be3473857,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.706045,2024-01-04,dining,Cafe Coffee Day,1237.5,INR,rule,,,1237,,,0.36,3
+56dae621-a793-48be-a531-e8001b79de5e,b55a3139-d13d-4757-8554-a9cd2846d584,Harsh Saxena,side_hustler,business,2026-06-20T14:54:28.706073,2024-01-04,dining,Zomato Dining,194.25,INR,rule,,,777,,,0.15,3
+cb5a5add-d5e3-46bf-8921-0c2cc65c302d,52defea3-971f-478e-a136-afbac5afceb9,Aditya Yadav,urban_foodie,gold,2026-06-20T14:54:28.706099,2024-01-04,entertainment,Amazon Prime,268.36,INR,rule,,,268,,,0.67,3
+ab9c5304-25f4-4437-b3fd-3f48fbd72afc,52defea3-971f-478e-a136-afbac5afceb9,Aditya Yadav,urban_foodie,gold,2026-06-20T14:54:28.706111,2024-01-04,entertainment,PVR Cinemas,385.48,INR,rule,,,385,,,0.67,3
+ff488fa6-f10e-4216-9642-e8decbe82e92,52defea3-971f-478e-a136-afbac5afceb9,Aditya Yadav,urban_foodie,gold,2026-06-20T14:54:28.706124,2024-01-04,retail,Croma,465.5,INR,rule,,,465,,,0.67,3
+23dbd9f8-0159-45e5-825a-de8c1cb00685,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.706168,2024-01-04,fuel,BPCL,978.08,INR,rule,,,978,,,0.27,3
+45809320-b207-4985-9a0b-8a3d514d263b,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.706212,2024-01-04,hotels,OYO,4379.67,INR,rule,,,21898,,,0.05,3
+e14c2a9e-68c4-4a9a-b1db-0a85a77a7dc8,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.706241,2024-01-04,flights,SpiceJet,8419.49,INR,rule,,,42097,,,0.05,3
+9028b234-c4d7-4721-8c60-d61d85f366af,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.706255,2024-01-04,entertainment,Amazon Prime,3249.25,INR,rule,,,3249,,,0.05,3
+59716f0d-bcf7-45c9-bf68-c19946c18a82,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.706268,2024-01-04,dining,Cafe Coffee Day,5118.75,INR,rule,,,15356,,,0.05,3
+17ec76ff-d936-4463-a257-a9c3aca8d498,f23f3e2a-f897-47a8-8c32-50ff35b9ef8d,Ananya Chatterjee,remote_worker,green,2026-06-20T14:54:28.706317,2024-01-04,retail,Reliance Digital,1401.38,INR,rule,,,1401,,,0.3,3
+d19077d3-0c76-44a9-8eef-f859ee8f917d,f23f3e2a-f897-47a8-8c32-50ff35b9ef8d,Ananya Chatterjee,remote_worker,green,2026-06-20T14:54:28.706329,2024-01-04,entertainment,Amazon Prime,1703.55,INR,rule,,,1703,,,0.3,3
+dfaf123d-00d7-40c1-8152-be284fa99b06,bbaacf94-f616-4d33-ab26-213b0ae7ab66,Sneha Ghosh,suburban_family,green,2026-06-20T14:54:28.706363,2024-01-04,fuel,Essar Oil,643.75,INR,rule,,,643,,,0.18,3
+f3aa296a-4906-4d5e-abd1-817d6fc4cc62,bbaacf94-f616-4d33-ab26-213b0ae7ab66,Sneha Ghosh,suburban_family,green,2026-06-20T14:54:28.706375,2024-01-04,entertainment,Netflix India,257.36,INR,rule,,,257,,,0.18,3
+f0628437-0547-4618-8d46-68b614d974c2,bbaacf94-f616-4d33-ab26-213b0ae7ab66,Sneha Ghosh,suburban_family,green,2026-06-20T14:54:28.706387,2024-01-04,fuel,Essar Oil,571.39,INR,rule,,,571,,,0.18,3
+f1010f3d-4147-4a71-9687-b9107e2e87c6,bbaacf94-f616-4d33-ab26-213b0ae7ab66,Sneha Ghosh,suburban_family,green,2026-06-20T14:54:28.706416,2024-01-04,retail,Amazon India,802.36,INR,rule,,,802,,,0.18,3
+1507bfb2-4466-4a9b-8d18-67af8dcd948c,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.706466,2024-01-04,retail,Croma,1904.63,INR,rule,,,1904,,,0.22,3
+63ebe242-7db8-4620-b027-602cac080c59,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.706479,2024-01-04,entertainment,Hotstar,713.59,INR,rule,,,713,,,0.22,3
+120431f2-2226-42b2-b4ab-68ce601dcdc5,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.706491,2024-01-04,retail,Nykaa,1569.57,INR,rule,,,1569,,,0.22,3
+b13bd612-085e-4e24-b7a8-308ec3b82c48,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.706504,2024-01-04,retail,Amazon India,994.36,INR,rule,,,994,,,0.22,3
+7fc1b833-8326-4fa3-9ddd-1c73a6ea8e45,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.706553,2024-01-04,transit,Rapido,336.21,INR,rule,,,336,,,0.25,3
+0022b14a-ec55-471f-8969-59197b5a3799,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.706566,2024-01-04,groceries,Nature's Basket,1080.55,INR,rule,,,1080,,,0.25,3
+d8f3abe7-b38e-40a8-9903-52c1519cc52d,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.706596,2024-01-04,flights,IndiGo,3150.0,INR,rule,,,15750,,,0.25,3
+93bfa394-972c-4dff-9bc6-1356f6d4e4c4,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.706609,2024-01-04,fuel,BPCL,512.96,INR,rule,,,512,,,0.25,3
+a5cb0ce8-7c6f-4786-9a65-73d40a70981b,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.706679,2024-01-04,dining,McDonald's India,1697.65,INR,rule,,,5092,,,0.27,3
+7d75b1ea-8959-4349-b915-ddca28150b21,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.706706,2024-01-04,flights,AirAsia India,3114.0,INR,rule,,,15570,,,0.27,3
+0163dd01-473b-4f99-b9fa-b7e0f657a3e1,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.706720,2024-01-04,groceries,Reliance Fresh,554.74,INR,rule,,,554,,,0.27,3
+1dcda131-4d13-4703-a034-bfb403571048,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.706748,2024-01-04,flights,IndiGo,3114.0,INR,rule,,,15570,,,0.27,3
+1fbfbc70-4cd9-4867-b7f6-c35ff46bae3f,4f0eed43-e326-4b02-98b9-a7c0f53b04e5,Rahul Varma,young_professional,gold,2026-06-20T14:54:28.706802,2024-01-04,dining,Social,467.4,INR,rule,,,1869,,,0.21,3
+fbb1fad3-7487-4887-a5a1-b3eb898a82f5,4f0eed43-e326-4b02-98b9-a7c0f53b04e5,Rahul Varma,young_professional,gold,2026-06-20T14:54:28.706815,2024-01-04,entertainment,Amazon Prime,230.11,INR,rule,,,230,,,0.21,3
+9bbfcc72-56d5-4e17-a06b-fc05dd7343f0,58a8e8ad-0980-4920-a798-1a00448000ed,Geeta Trivedi,side_hustler,green,2026-06-20T14:54:28.706851,2024-01-04,transit,Uber India,161.5,INR,rule,,,484,,,0.33,3
+52bd3c0c-cb3c-4d61-876c-f400f6a324c7,58a8e8ad-0980-4920-a798-1a00448000ed,Geeta Trivedi,side_hustler,green,2026-06-20T14:54:28.706864,2024-01-04,transit,Mumbai Metro,228.84,INR,rule,,,686,,,0.33,3
+bdd16b7b-3a4e-40a5-9256-dc4e8566967c,58a8e8ad-0980-4920-a798-1a00448000ed,Geeta Trivedi,side_hustler,green,2026-06-20T14:54:28.706877,2024-01-04,retail,Amazon India,584.5,INR,rule,,,584,,,0.33,3
+c3f288b2-339b-4a48-9f61-199d40009656,dbb6d036-3997-4e70-8677-8096b01668c2,Prateek Das,young_professional,gold,2026-06-20T14:54:28.706918,2024-01-04,entertainment,Netflix India,230.92,INR,rule,,,230,,,0.13,3
+54f12674-9c6e-487b-9ce0-d0ce4a16ca93,dbb6d036-3997-4e70-8677-8096b01668c2,Prateek Das,young_professional,gold,2026-06-20T14:54:28.706931,2024-01-04,dining,Barbeque Nation,358.26,INR,rule,,,1433,,,0.13,3
+04315298-4a7e-4fd2-9300-2438b238f2f0,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.706983,2024-01-04,flights,IndiGo,3294.0,INR,rule,,,9882,,,0.17,3
+d0170b93-5538-4787-800c-3f678f3767d1,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.706996,2024-01-04,hotels,Oberoi Hotels,2272.86,INR,rule,,,2272,,,0.17,3
+af446516-801e-4d50-b944-7c99ae1ef991,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.707009,2024-01-04,entertainment,Hotstar,515.05,INR,rule,,,515,,,0.17,3
+4890e349-455c-455c-aabc-6b0c69597f70,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.707037,2024-01-04,flights,IndiGo,3294.0,INR,rule,,,9882,,,0.17,3
+bc1b670d-5173-4bc8-86c9-ae64bddb3b3b,a96a0875-8836-4c36-9e52-56c4931460da,Tanvi Rao,budget_conscious,green,2026-06-20T14:54:28.707104,2024-01-04,dining,Barbeque Nation,253.84,INR,rule,,,253,,,0.36,3
+fa0b95ae-be77-46fe-89e4-5dc56d231462,a96a0875-8836-4c36-9e52-56c4931460da,Tanvi Rao,budget_conscious,green,2026-06-20T14:54:28.707117,2024-01-04,fuel,HPCL,430.5,INR,rule,,,430,,,0.36,3
+606656a7-d12e-4fb8-8c71-5b04dee938c1,a96a0875-8836-4c36-9e52-56c4931460da,Tanvi Rao,budget_conscious,green,2026-06-20T14:54:28.707130,2024-01-04,dining,McDonald's India,226.08,INR,rule,,,226,,,0.36,3
+186a415b-4c3b-4817-8b81-74e18098d2f5,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.707189,2024-01-04,hotels,OYO,2817.51,INR,rule,,,14087,,,0.76,3
+24b7d62c-8f2e-449c-ba0f-b232ba99ecce,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.707217,2024-01-04,retail,Reliance Digital,5871.29,INR,rule,,,5871,,,0.76,3
+3759568d-1d55-47cf-8c68-6037f8d02f9f,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.707231,2024-01-04,dining,McDonald's India,3255.0,INR,rule,,,9765,,,0.76,3
+9346779c-1c85-4bca-b375-4286f3c5ab14,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.707244,2024-01-04,dining,Social,3906.0,INR,rule,,,11718,,,0.76,3
+d8c3704e-c944-40e4-962a-3a1b1639028c,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.707256,2024-01-04,entertainment,Netflix India,2232.0,INR,rule,,,2232,,,0.76,3
+e0e5dfd4-71f2-4f0e-a391-8650f81b312f,b6f444b7-d0e5-4da3-a412-a491a55a2970,Abhishek Banerjee,budget_conscious,green,2026-06-20T14:54:28.707315,2024-01-04,retail,Flipkart,577.5,INR,rule,,,577,,,0.35,3
+06c48c3f-c48a-4c2b-a7b2-760cfbcb6fb5,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.707358,2024-01-04,flights,AirAsia India,3510.0,INR,rule,,,10530,,,0.05,3
+1d62b2eb-5dc6-4933-9ee7-688b81f65ee3,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.707372,2024-01-04,entertainment,Amazon Prime,679.89,INR,rule,,,679,,,0.05,3
+75d4f62c-06d8-4870-842f-21c1b15e76bc,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.707384,2024-01-04,retail,Flipkart,983.44,INR,rule,,,983,,,0.05,3
+6705778b-f77a-482f-a722-eae41b320b78,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.707397,2024-01-04,retail,Croma,1904.12,INR,rule,,,1904,,,0.05,3
+83ae00f5-5472-4479-9c3d-918e07b42a72,a44e8d2e-895f-42af-a2e3-96be99ec7190,Meera Das,retiree,gold,2026-06-20T14:54:28.707447,2024-01-04,retail,Reliance Digital,598.5,INR,rule,,,598,,,0.29,3
+770c2944-430b-4235-b366-31cea453426a,a44e8d2e-895f-42af-a2e3-96be99ec7190,Meera Das,retiree,gold,2026-06-20T14:54:28.707463,2024-01-04,groceries,Nature's Basket,508.24,INR,rule,,,2032,,,0.29,3
+8c891a46-104d-4015-991e-5a2864107a98,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.707513,2024-01-04,hotels,Taj Hotels,2386.02,INR,rule,,,2386,,,0.18,3
+0240d737-cd7e-4832-b46e-9f5dbe0cf708,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.707541,2024-01-04,hotels,Lemon Tree,1255.8,INR,rule,,,1255,,,0.18,3
+3f391f2c-d580-4fb1-8cd4-a074fd0cda11,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.707569,2024-01-04,hotels,Lemon Tree,1255.8,INR,rule,,,1255,,,0.18,3
+2632d889-f091-43b6-a706-cb1c6200c256,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.707599,2024-01-04,flights,Air India,3931.2,INR,rule,,,11793,,,0.18,3
+da69453f-9014-4099-9c24-ca52b5fe36d8,8cafc291-c82b-4f1c-9318-ca7d33490eed,Arya Mukherjee,suburban_family,gold,2026-06-20T14:54:28.707653,2024-01-04,groceries,Nature's Basket,827.59,INR,rule,,,3310,,,0.28,3
+cf036c07-c29c-42b1-88e5-a2911987555f,8cafc291-c82b-4f1c-9318-ca7d33490eed,Arya Mukherjee,suburban_family,gold,2026-06-20T14:54:28.707666,2024-01-04,fuel,Reliance Petroleum,678.02,INR,rule,,,678,,,0.28,3
+b057ec96-dac4-42ec-8709-36488513d5ae,4283d912-304a-4fd1-98e7-98c71574d089,Dhruv Das,retiree,gold,2026-06-20T14:54:28.707704,2024-01-04,groceries,Nature's Basket,347.49,INR,rule,,,1389,,,0.38,3
+3ac85784-d301-41d0-8310-a38b5d45f9b7,4283d912-304a-4fd1-98e7-98c71574d089,Dhruv Das,retiree,gold,2026-06-20T14:54:28.707717,2024-01-04,groceries,Zepto,412.08,INR,rule,,,1648,,,0.38,3
+ec39ec54-a58c-4efc-a7d4-021083ef7163,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.707751,2024-01-04,retail,Flipkart,1663.85,INR,rule,,,1663,,,0.21,3
+85b15bcc-e2ba-4494-9360-adbcc346abb6,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.707782,2024-01-04,retail,Flipkart,2520.23,INR,rule,,,2520,,,0.21,3
+21e3a91a-2aab-4b26-8bf0-31290db07a82,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.707811,2024-01-04,flights,Akasa Air,3548.13,INR,rule,,,17740,,,0.21,3
+b6cd179c-d201-40ee-bf05-359431ee84fc,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.707825,2024-01-04,dining,Zomato Dining,641.85,INR,rule,,,1925,,,0.21,3
+fea0fe10-5383-4f15-8c1e-292d7b0d1e24,acb85ba6-dceb-43df-9859-4bdf95a86136,Sneha Yadav,retiree,green,2026-06-20T14:54:28.707893,2024-01-04,retail,Nykaa,589.05,INR,rule,,,589,,,0.47,3
+c82e878a-64cd-4fcf-805c-7afbf6d95a88,cb3bd3ee-3e71-4ac1-8ceb-16afe5ed17d4,Suresh Verma,retiree,gold,2026-06-20T14:54:28.707920,2024-01-04,groceries,Zepto,266.56,INR,rule,,,1066,,,0.3,3
+f6ee7bd2-8aff-4051-a268-1a488c136e1a,cb3bd3ee-3e71-4ac1-8ceb-16afe5ed17d4,Suresh Verma,retiree,gold,2026-06-20T14:54:28.707934,2024-01-04,groceries,DMart,308.89,INR,rule,,,1235,,,0.3,3
+b71de875-116d-4674-a2f3-3c97467fac46,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.707968,2024-01-04,hotels,Lemon Tree,5156.62,INR,rule,,,25783,,,0.23,3
+674b4ca4-772d-45b4-9d85-4f455ece46be,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.707980,2024-01-04,entertainment,PVR Cinemas,1736.24,INR,rule,,,1736,,,0.23,3
+c86519b2-4d67-468a-9a78-59f544bffe14,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.708010,2024-01-04,flights,IndiGo,3186.0,INR,rule,,,15930,,,0.23,3
+669ccd41-c128-442f-8cd3-319a4f99f0e2,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.708072,2024-01-04,hotels,Lemon Tree,1214.4,INR,rule,,,1214,,,0.24,3
+453b5f1b-3b83-4fa2-aef1-a38cbe989372,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.708101,2024-01-04,flights,Vistara,4435.2,INR,rule,,,13305,,,0.24,3
+2db81ba6-5773-4b46-ab66-3ee5cf726f62,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.708153,2024-01-04,flights,SpiceJet,2678.4,INR,rule,,,2678,,,0.14,3
+75e9343b-b87e-4743-b58b-c3bf29de66d0,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.708167,2024-01-04,retail,Croma,1033.13,INR,rule,,,1033,,,0.14,3
+42ba857d-88a1-45a7-a3b9-0af26ec38f6b,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.708179,2024-01-04,groceries,Zepto,1730.01,INR,rule,,,1730,,,0.14,3
+cc614f8e-1995-4aba-b5a7-1bd60bfea648,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.708208,2024-01-04,flights,IndiGo,3348.0,INR,rule,,,3348,,,0.14,3
+724a1567-bcca-43c2-8cd3-caae669a3056,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.708221,2024-01-04,retail,Flipkart,2891.45,INR,rule,,,2891,,,0.14,3
+8a58c791-2815-4e65-a99d-5a3bdda02c42,7d47b85f-bd09-4d44-ac44-85de1d8edda5,Aditi Varma,young_professional,gold,2026-06-20T14:54:28.708282,2024-01-04,fuel,Indian Oil,472.5,INR,rule,,,472,,,0.2,3
+d9ce9aa2-3b6a-4e17-865c-778f1e3db856,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.708310,2024-01-04,dining,Cafe Coffee Day,3890.98,INR,rule,,,11672,,,0.03,3
+da158b17-7365-4204-9e59-3b726e4adbfb,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.708339,2024-01-04,retail,Myntra,10144.22,INR,rule,,,10144,,,0.03,3
+62095f72-5692-4ca2-8472-ea74e4b120f6,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.708367,2024-01-04,flights,Vistara,9640.67,INR,rule,,,48203,,,0.03,3
+2b76c48c-2364-4f14-8a90-6e7c55a7d090,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.708394,2024-01-04,hotels,Lemon Tree,4805.51,INR,rule,,,24027,,,0.03,3
+cc9f1f86-ff76-4ca9-9d2f-58fb985ca1e3,c78cfeaf-a0ab-4493-9346-14ebdec600fb,Arya Sharma,young_professional,gold,2026-06-20T14:54:28.710855,2024-01-05,transit,Delhi Metro,135.86,INR,rule,,,135,,,0.3,4
+df968660-f77d-4558-a2d2-61e38ed83444,c78cfeaf-a0ab-4493-9346-14ebdec600fb,Arya Sharma,young_professional,gold,2026-06-20T14:54:28.710878,2024-01-05,dining,Haldiram's,597.38,INR,rule,,,2389,,,0.3,4
+eb329699-25f6-4534-84c3-c3c186cb71e7,c78cfeaf-a0ab-4493-9346-14ebdec600fb,Arya Sharma,young_professional,gold,2026-06-20T14:54:28.710932,2024-01-05,retail,Myntra,595.0,INR,rule,,,595,,,0.3,4
+51be5fa8-95aa-4987-a8d9-9f57657d321f,e6141466-cf83-4a87-bfb7-75ab2d05831f,Riya Bose,budget_conscious,green,2026-06-20T14:54:28.711001,2024-01-05,groceries,Blinkit,358.33,INR,rule,,,358,,,0.22,4
+f9e6f866-6d18-48d8-a352-6258496557a0,e6141466-cf83-4a87-bfb7-75ab2d05831f,Riya Bose,budget_conscious,green,2026-06-20T14:54:28.711015,2024-01-05,groceries,Blinkit,588.21,INR,rule,,,588,,,0.22,4
+5fce6711-22a8-47a5-9af8-b27f8be9dbaa,669fb8a3-f7d6-45fe-b3c6-5b9d9a31d105,Vishal Mishra,suburban_family,gold,2026-06-20T14:54:28.711056,2024-01-05,groceries,Reliance Fresh,824.83,INR,rule,,,3299,,,0.24,4
+d6087e3d-6c5f-43d0-95ea-f93c7b63da7d,669fb8a3-f7d6-45fe-b3c6-5b9d9a31d105,Vishal Mishra,suburban_family,gold,2026-06-20T14:54:28.711070,2024-01-05,entertainment,Amazon Prime,517.87,INR,rule,,,517,,,0.24,4
+47131be0-2b67-491a-b05a-d55cf07c9cc6,669fb8a3-f7d6-45fe-b3c6-5b9d9a31d105,Vishal Mishra,suburban_family,gold,2026-06-20T14:54:28.711083,2024-01-05,groceries,DMart,1091.45,INR,rule,,,4365,,,0.24,4
+884f9365-cd3f-4bfa-af53-75324f376544,669fb8a3-f7d6-45fe-b3c6-5b9d9a31d105,Vishal Mishra,suburban_family,gold,2026-06-20T14:54:28.711095,2024-01-05,hotels,Lemon Tree,1214.4,INR,rule,,,1214,,,0.24,4
+7315b7ec-cb4a-430e-aa24-0283b6695225,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.711148,2024-01-05,entertainment,Hotstar,894.76,INR,rule,,,1789,,,0.23,4
+4ef0aaa2-7c54-422d-942b-d15dcfd13152,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.711161,2024-01-05,transit,Delhi Metro,401.61,INR,rule,,,803,,,0.23,4
+e02dfcb0-47b4-4897-9923-7f1ca9632323,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.711174,2024-01-05,hotels,OYO,1173.9,INR,rule,,,4695,,,0.23,4
+93e66902-aca2-4065-9ad4-763153d8bd7a,a8affc7f-7ec5-47b0-8ae0-002af5dfb8d1,Nisha Menon,corporate_warrior,business,2026-06-20T14:54:28.711212,2024-01-05,dining,Cafe Coffee Day,1512.33,INR,rule,,,6049,,,0.23,4
+2ea525ce-a56c-450d-b61c-2b92aa9a72b0,a0f6d673-84d5-417c-895b-17fc92e24323,Gaurav Dixit,young_professional,gold,2026-06-20T14:54:28.711273,2024-01-05,groceries,Reliance Fresh,224.4,INR,rule,,,897,,,0.64,4
+10226bfa-a83d-4e77-8fd1-01b7ea971926,a0f6d673-84d5-417c-895b-17fc92e24323,Gaurav Dixit,young_professional,gold,2026-06-20T14:54:28.711287,2024-01-05,transit,Delhi Metro,126.4,INR,rule,,,126,,,0.64,4
+33ce02ed-edba-4419-9f04-15065705cdcf,a0f6d673-84d5-417c-895b-17fc92e24323,Gaurav Dixit,young_professional,gold,2026-06-20T14:54:28.711322,2024-01-05,transit,Ola,149.22,INR,rule,,,149,,,0.64,4
+42738f9d-25e5-4694-a52c-f29bf26483fe,f6fb88ce-49fc-419a-8a3c-231d9d8042f4,Dhruv Chatterjee,suburban_family,gold,2026-06-20T14:54:28.711369,2024-01-05,groceries,Blinkit,644.72,INR,rule,,,2578,,,0.39,4
+48af5421-54ae-493c-b148-d9f889b74ca3,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.711398,2024-01-05,entertainment,Spotify,625.55,INR,rule,,,625,,,0.1,4
+3e729ef9-30c0-4ba2-b6b2-c9dcc2bff4a4,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.711411,2024-01-05,entertainment,Netflix India,694.59,INR,rule,,,694,,,0.1,4
+2b5b8475-6fc0-4271-a619-cd7809dc5b08,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.711444,2024-01-05,dining,Zomato Dining,825.07,INR,rule,,,3300,,,0.1,4
+12f3398f-ea7d-4725-a66d-41958399fcc0,8ad32e33-d3d3-492f-bdf1-c4a0bcc66cdb,Harsh Varma,urban_foodie,gold,2026-06-20T14:54:28.711460,2024-01-05,groceries,Blinkit,700.45,INR,rule,,,2801,,,0.1,4
+b44b5dff-0058-4d22-8f15-964b9812a415,5b2fd184-60fc-44a5-b384-58eb192be81e,Pooja Yadav,retiree,green,2026-06-20T14:54:28.711515,2024-01-05,fuel,HPCL,485.63,INR,rule,,,485,,,0.15,4
+3768df50-3126-4370-a22a-cca15503bf9f,5b2fd184-60fc-44a5-b384-58eb192be81e,Pooja Yadav,retiree,green,2026-06-20T14:54:28.711529,2024-01-05,fuel,HPCL,485.63,INR,rule,,,485,,,0.15,4
+3204a9e1-6bdd-4de5-8bf2-3bf5dc123838,41822033-490d-4c34-ba42-8da11131a3e6,Sneha Shukla,side_hustler,green,2026-06-20T14:54:28.711567,2024-01-05,entertainment,PVR Cinemas,208.14,INR,rule,,,208,,,0.31,4
+9b9ce43f-78c3-4231-afa1-c5c8730919cc,41822033-490d-4c34-ba42-8da11131a3e6,Sneha Shukla,side_hustler,green,2026-06-20T14:54:28.711581,2024-01-05,entertainment,Netflix India,144.36,INR,rule,,,144,,,0.31,4
+907b2795-c67e-424a-8b4e-bdf716797bf8,41822033-490d-4c34-ba42-8da11131a3e6,Sneha Shukla,side_hustler,green,2026-06-20T14:54:28.711593,2024-01-05,retail,Croma,591.5,INR,rule,,,591,,,0.31,4
+3088cb7f-7af8-4d79-bbf9-3a2b33a8005c,41822033-490d-4c34-ba42-8da11131a3e6,Sneha Shukla,side_hustler,green,2026-06-20T14:54:28.711628,2024-01-05,transit,Ola,432.21,INR,rule,,,1296,,,0.31,4
+aff4636a-0ce6-4c51-b25f-2494ddbf156a,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.711704,2024-01-05,flights,Air India,3909.16,INR,rule,,,19545,,,0.42,4
+bcf07f59-9bdb-441c-a15e-71852a140719,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.711733,2024-01-05,flights,Akasa Air,2844.0,INR,rule,,,14220,,,0.42,4
+e5c7c45c-8cb3-42cf-b0d1-143bf0e2b4a2,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.711748,2024-01-05,entertainment,Hotstar,516.45,INR,rule,,,516,,,0.42,4
+eaa4d112-958f-4dd3-bdf3-a2fc21b16e49,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.711762,2024-01-05,dining,Cafe Coffee Day,1297.96,INR,rule,,,3893,,,0.42,4
+25e9a7d7-69ec-4bc9-b27a-2886e477198e,7fb8cc28-f0c5-4d19-9291-9ab64752f81f,Nisha Joshi,globe_trotter,platinum,2026-06-20T14:54:28.711791,2024-01-05,flights,Akasa Air,2844.0,INR,rule,,,14220,,,0.42,4
+73864f28-c37b-4fcb-87fa-a7d8a1b11c39,af19645d-b405-4f6e-8164-97acc2d5c7ad,Siddharth Singh,urban_foodie,gold,2026-06-20T14:54:28.711852,2024-01-05,groceries,Reliance Fresh,555.66,INR,rule,,,2222,,,0.8,4
+0ea4e77d-f0ea-4bf8-aada-3d29a645ec8d,af19645d-b405-4f6e-8164-97acc2d5c7ad,Siddharth Singh,urban_foodie,gold,2026-06-20T14:54:28.711866,2024-01-05,transit,Rapido,53.12,INR,rule,,,53,,,0.8,4
+6ce02b4d-f3d0-44c6-90a5-7780db982f5b,af19645d-b405-4f6e-8164-97acc2d5c7ad,Siddharth Singh,urban_foodie,gold,2026-06-20T14:54:28.711879,2024-01-05,retail,Croma,816.12,INR,rule,,,816,,,0.8,4
+0c8a9208-1afa-49a1-90b1-f4b4e78e59e3,7c768202-fe8f-48eb-9967-0487fb0fe4cd,Suresh Kumar,budget_conscious,green,2026-06-20T14:54:28.711925,2024-01-05,dining,Haldiram's,221.99,INR,rule,,,221,,,0.09,4
+a879f4c5-60ff-449f-bd8e-dadb3913015f,7c768202-fe8f-48eb-9967-0487fb0fe4cd,Suresh Kumar,budget_conscious,green,2026-06-20T14:54:28.711938,2024-01-05,dining,Social,240.66,INR,rule,,,240,,,0.09,4
+bdb48f16-e270-4d19-aa5c-9437abb37898,92e995fa-c94e-43d6-aad8-5a984d53a9cd,Arya Ghosh,urban_foodie,gold,2026-06-20T14:54:28.711974,2024-01-05,transit,IRCTC,209.52,INR,rule,,,209,,,0.24,4
+ba279c3b-0f7d-4387-b15a-d14f4ff773b7,92e995fa-c94e-43d6-aad8-5a984d53a9cd,Arya Ghosh,urban_foodie,gold,2026-06-20T14:54:28.712005,2024-01-05,groceries,Zepto,381.16,INR,rule,,,1524,,,0.24,4
+d67eaf27-fe9c-4b3a-a6d8-888aee6e5dc3,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.712056,2024-01-05,retail,Myntra,1068.84,INR,rule,,,1068,,,0.45,4
+a16d0b2f-d601-447f-a4d8-26894400ac03,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.712070,2024-01-05,fuel,Indian Oil,406.88,INR,rule,,,406,,,0.45,4
+0957745f-040e-4df7-9ab0-0dad1376e5fa,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.712085,2024-01-05,entertainment,Spotify,488.75,INR,rule,,,488,,,0.45,4
+e28b332f-a2fc-49ef-b5aa-5dde03b839de,6194cba0-9a53-4964-866a-3756ea6c38be,Sneha Tiwari,suburban_family,gold,2026-06-20T14:54:28.712097,2024-01-05,dining,McDonald's India,189.6,INR,rule,,,758,,,0.45,4
+3c901efb-28c4-4b4f-b9c5-5fe881ddb131,25ae312e-4e51-4342-a98b-62fdcdad1017,Akash Tiwari,budget_conscious,green,2026-06-20T14:54:28.712147,2024-01-05,groceries,Reliance Fresh,295.55,INR,rule,,,295,,,0.34,4
+57c8fd07-22d2-43ee-acc1-8ade19d2c61a,25ae312e-4e51-4342-a98b-62fdcdad1017,Akash Tiwari,budget_conscious,green,2026-06-20T14:54:28.712160,2024-01-05,retail,Myntra,581.0,INR,rule,,,581,,,0.34,4
+b82b5b94-51e9-49e8-84ca-4b1acf9d0cac,25ae312e-4e51-4342-a98b-62fdcdad1017,Akash Tiwari,budget_conscious,green,2026-06-20T14:54:28.712173,2024-01-05,fuel,BPCL,435.75,INR,rule,,,435,,,0.34,4
+7bd8bace-617b-4968-b376-407aff91c3e0,25ae312e-4e51-4342-a98b-62fdcdad1017,Akash Tiwari,budget_conscious,green,2026-06-20T14:54:28.712188,2024-01-05,dining,Zomato Dining,174.3,INR,rule,,,174,,,0.34,4
+b42a7aa1-3cdd-49a6-b339-ebab3f4fa412,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.712262,2024-01-05,retail,Myntra,18371.57,INR,rule,,,18371,,,0.42,4
+6ad0edff-b809-4d68-9e05-60f68f2df844,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.712292,2024-01-05,retail,Flipkart,12813.12,INR,rule,,,12813,,,0.42,4
+8c53e639-1c4e-4abf-9388-641310e80ec1,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.712321,2024-01-05,flights,Vistara,16140.85,INR,rule,,,80704,,,0.42,4
+fae64a41-4e71-4b1f-8982-92e3c731d008,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.712352,2024-01-05,flights,Akasa Air,11344.46,INR,rule,,,56722,,,0.42,4
+3897bd2f-cb61-4d38-ad04-4d5ab58ee035,f3e880b7-2652-43c3-9f66-1dc440466b1f,Arjun Rao,luxury_spender,platinum,2026-06-20T14:54:28.712379,2024-01-05,flights,Vistara,7771.36,INR,rule,,,38856,,,0.42,4
+9da6ffef-8266-4e12-92ed-d72f4d469165,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.712438,2024-01-05,retail,Myntra,626.5,INR,rule,,,626,,,0.21,4
+ef8aa059-2650-412e-9c2f-f2683b4c02d4,b9411019-c263-4b81-ad89-c82df24174a4,Chetan Trivedi,side_hustler,green,2026-06-20T14:54:28.712452,2024-01-05,transit,Mumbai Metro,357.63,INR,rule,,,1072,,,0.21,4
+e5794dcc-f380-49e9-8c1b-af472acbf952,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.712503,2024-01-05,flights,Vistara,11527.42,INR,rule,,,57637,,,0.4,4
+bad4c5e6-dc00-47c3-9288-30d724da37cc,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.712532,2024-01-05,hotels,ITC Hotels,5030.36,INR,rule,,,25151,,,0.4,4
+d0d0cfae-4d6f-4f6b-bdbb-6e88326b07c5,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.712545,2024-01-05,dining,Barbeque Nation,4568.14,INR,rule,,,13704,,,0.4,4
+1ac93d29-a89c-47da-a19c-598c8edc7a94,d793c89d-3003-47d3-8fdc-b4719a71ceb0,Priya Gupta,luxury_spender,platinum,2026-06-20T14:54:28.712560,2024-01-05,entertainment,Hotstar,2304.0,INR,rule,,,2304,,,0.4,4
+b0816105-b609-4e29-9863-15dd76e6c55d,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.712625,2024-01-05,flights,Akasa Air,3377.23,INR,rule,,,16886,,,0.14,4
+fb1f404f-83fd-45fb-96f4-37a88873c920,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.712654,2024-01-05,hotels,Lemon Tree,3836.94,INR,rule,,,19184,,,0.14,4
+4407c344-dec0-4ecf-98b0-d21c78f86639,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.712683,2024-01-05,flights,Air India,4307.85,INR,rule,,,21539,,,0.14,4
+b45c4dcc-869a-4485-905f-6b40995bb6ec,4a2e16a7-ec9a-475a-b83d-bc1ea7d51d92,Vishal Pandey,corporate_warrior,platinum,2026-06-20T14:54:28.712696,2024-01-05,hotels,Taj Hotels,5476.68,INR,rule,,,27383,,,0.14,4
+846e8a9c-646a-4360-a9a6-a4fa811dea7b,36e17ebe-26cc-4aae-9bd5-6b6bdcfbcdd8,Sachin Menon,side_hustler,business,2026-06-20T14:54:28.712745,2024-01-05,groceries,Reliance Fresh,427.46,INR,rule,,,854,,,0.41,4
+bfad10da-8c2c-4f6d-ac78-bdbc363e31c7,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.712771,2024-01-05,groceries,Nature's Basket,431.02,INR,rule,,,431,,,0.36,4
+93b756f8-9d25-4163-9c2f-975589aabc7d,f30bb124-d5e8-4147-b8c0-a31a8c800742,Vishal Khanna,urban_foodie,green,2026-06-20T14:54:28.712784,2024-01-05,hotels,ITC Hotels,1131.6,INR,rule,,,1131,,,0.36,4
+b0e3f7e3-20ca-4081-9003-095153e312d2,b55a3139-d13d-4757-8554-a9cd2846d584,Harsh Saxena,side_hustler,business,2026-06-20T14:54:28.712832,2024-01-05,fuel,Reliance Petroleum,485.63,INR,rule,,,971,,,0.15,4
+27fb78df-c0d7-4095-93fa-9c638a6940e5,b55a3139-d13d-4757-8554-a9cd2846d584,Harsh Saxena,side_hustler,business,2026-06-20T14:54:28.712860,2024-01-05,fuel,Reliance Petroleum,485.63,INR,rule,,,971,,,0.15,4
+e75eb73c-f8f8-47f2-8951-00c16eb47047,52defea3-971f-478e-a136-afbac5afceb9,Aditya Yadav,urban_foodie,gold,2026-06-20T14:54:28.712893,2024-01-05,groceries,Big Bazaar,379.16,INR,rule,,,1516,,,0.67,4
+46d53780-3210-4253-a801-d9216987099b,52defea3-971f-478e-a136-afbac5afceb9,Aditya Yadav,urban_foodie,gold,2026-06-20T14:54:28.712906,2024-01-05,retail,Reliance Digital,465.5,INR,rule,,,465,,,0.67,4
+3afc35bb-fea4-4f5f-a0ec-00ec81017179,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.712939,2024-01-05,retail,Flipkart,624.73,INR,rule,,,624,,,0.27,4
+3d3f51c5-f512-4f95-bdac-80ba3ee03ae0,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.712952,2024-01-05,transit,IRCTC,852.8,INR,rule,,,852,,,0.27,4
+1e287b19-c04a-4bdf-ab35-b7040d955a31,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.712965,2024-01-05,dining,Cafe Coffee Day,1117.81,INR,rule,,,3353,,,0.27,4
+24c19b3c-c39d-4081-b2d4-75b1c20ad28d,c49e0822-611f-4f47-ba92-f0d51f45d7cb,Suresh Kumar,globe_trotter,platinum,2026-06-20T14:54:28.712993,2024-01-05,hotels,Leela Palace,2916.76,INR,rule,,,14583,,,0.27,4
+9ba9c24b-8fb8-4dc7-b8f4-18468a2016a5,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.713069,2024-01-05,retail,Myntra,19420.36,INR,rule,,,19420,,,0.05,4
+99395125-a147-42fb-ab5d-a69e2874fbda,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.713083,2024-01-05,transit,Mumbai Metro,1462.5,INR,rule,,,1462,,,0.05,4
+52eb5af0-8008-470f-82a0-2a9f21edf50a,36c059ea-c65c-4778-bd1f-48514b8ebf2d,Vishal Chauhan,luxury_spender,platinum,2026-06-20T14:54:28.713111,2024-01-05,retail,Myntra,16008.19,INR,rule,,,16008,,,0.05,4
+bef0bd1b-3f23-470b-8eb7-bd0838cb602f,f23f3e2a-f897-47a8-8c32-50ff35b9ef8d,Ananya Chatterjee,remote_worker,green,2026-06-20T14:54:28.713153,2024-01-05,entertainment,Amazon Prime,1092.35,INR,rule,,,1092,,,0.3,4
+dbb636f6-7646-489b-8c0f-28e838e15f11,f23f3e2a-f897-47a8-8c32-50ff35b9ef8d,Ananya Chatterjee,remote_worker,green,2026-06-20T14:54:28.713182,2024-01-05,flights,AirAsia India,3060.0,INR,rule,,,3060,,,0.3,4
+242b8eb8-f84d-41fd-b40c-17eafd6650dd,f23f3e2a-f897-47a8-8c32-50ff35b9ef8d,Ananya Chatterjee,remote_worker,green,2026-06-20T14:54:28.713195,2024-01-05,entertainment,Hotstar,1211.99,INR,rule,,,1211,,,0.3,4
+e318f351-181c-4cc6-8f68-03c74754fffc,bbaacf94-f616-4d33-ab26-213b0ae7ab66,Sneha Ghosh,suburban_family,green,2026-06-20T14:54:28.713236,2024-01-05,dining,Barbeque Nation,248.43,INR,rule,,,248,,,0.18,4
+0d93c088-edb2-4aaf-ba6d-38fd9a5e9d10,bbaacf94-f616-4d33-ab26-213b0ae7ab66,Sneha Ghosh,suburban_family,green,2026-06-20T14:54:28.713249,2024-01-05,groceries,Big Bazaar,1030.38,INR,rule,,,1030,,,0.18,4
+eab201f9-785e-41d0-b45f-fd0fa24c9bca,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.713283,2024-01-05,fuel,Shell India,467.25,INR,rule,,,467,,,0.22,4
+d56ebe72-fa7a-4953-bc3f-d2039a1fd6ff,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.713296,2024-01-05,retail,Nykaa,2441.85,INR,rule,,,2441,,,0.22,4
+be763c2d-7bf1-4c08-a351-1d4411b12137,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.713327,2024-01-05,flights,Vistara,4485.6,INR,rule,,,13456,,,0.22,4
+8cb8fbcc-148c-42c4-a599-2fd9df1ef8a0,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.713341,2024-01-05,groceries,DMart,1008.53,INR,rule,,,4034,,,0.22,4
+fa57953d-35ae-4a9b-bc95-bef39df874b8,50ec584b-4b9a-4956-bb1f-2210c46498e7,Vikram Pillai,remote_worker,gold,2026-06-20T14:54:28.713355,2024-01-05,entertainment,Spotify,1366.32,INR,rule,,,1366,,,0.22,4
+ad7679f0-ff27-4dc7-8c49-7b1e0f516252,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.713427,2024-01-05,dining,Zomato Dining,2494.66,INR,rule,,,7483,,,0.25,4
+1fabdb72-0a33-4600-88e6-3a1c9617a5db,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.713454,2024-01-05,flights,Air India,5583.29,INR,rule,,,27916,,,0.25,4
+6498dc1c-aaf1-48da-8560-a5b74e6f3450,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.713468,2024-01-05,groceries,DMart,1220.56,INR,rule,,,1220,,,0.25,4
+0826fee0-2c8d-4dc5-9c48-cc23f6d7835f,bb7ad475-e1d2-4d0d-b5d7-47f3d11950b0,Harsh Nair,corporate_warrior,platinum,2026-06-20T14:54:28.713480,2024-01-05,transit,Mumbai Metro,1106.74,INR,rule,,,1106,,,0.25,4
+108fb41f-abd2-4230-acbc-d933d017d2c5,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.713547,2024-01-05,flights,Air India,3736.8,INR,rule,,,18684,,,0.27,4
+be47f119-2bef-41f8-ae7b-6d7613c9e090,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.713574,2024-01-05,dining,Cafe Coffee Day,2891.26,INR,rule,,,8673,,,0.27,4
+08ce4449-3d08-4ba4-adb1-6fab4acfcb84,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.713588,2024-01-05,transit,IRCTC,331.11,INR,rule,,,331,,,0.27,4
+ef0243cd-4e9f-488b-b649-1f5a39f7e46e,5e0bc5eb-ec17-4170-92a9-61530626eee3,Abhishek Kumar,corporate_warrior,platinum,2026-06-20T14:54:28.713600,2024-01-05,entertainment,BookMyShow,1320.65,INR,rule,,,1320,,,0.27,4
+80b7ccce-344b-4b55-9b32-b7cc57610948,4f0eed43-e326-4b02-98b9-a7c0f53b04e5,Rahul Varma,young_professional,gold,2026-06-20T14:54:28.713649,2024-01-05,fuel,HPCL,469.88,INR,rule,,,469,,,0.21,4
+be8be331-1eae-43f9-a1e7-4ca4a867d1a5,4f0eed43-e326-4b02-98b9-a7c0f53b04e5,Rahul Varma,young_professional,gold,2026-06-20T14:54:28.713662,2024-01-05,groceries,Blinkit,295.35,INR,rule,,,1181,,,0.21,4
+1dbe7cb9-5191-41d5-8f2e-70887123b69e,58a8e8ad-0980-4920-a798-1a00448000ed,Geeta Trivedi,side_hustler,green,2026-06-20T14:54:28.713701,2024-01-05,retail,Amazon India,584.5,INR,rule,,,584,,,0.33,4
+11140944-ec1c-4ff8-9895-ad7732edc6b1,dbb6d036-3997-4e70-8677-8096b01668c2,Prateek Das,young_professional,gold,2026-06-20T14:54:28.713742,2024-01-05,hotels,Taj Hotels,2451.57,INR,rule,,,2451,,,0.13,4
+601f677f-c0d1-4b4f-8ad2-749559ec7289,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.713771,2024-01-05,retail,Nykaa,3278.88,INR,rule,,,3278,,,0.17,4
+aa08a2fe-fcad-4908-82d7-37a28332433b,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.713784,2024-01-05,retail,Myntra,3506.97,INR,rule,,,3506,,,0.17,4
+52735b79-081a-4b9f-ae22-463b78f325da,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.713796,2024-01-05,retail,Reliance Digital,3367.87,INR,rule,,,3367,,,0.17,4
+8f5b632a-058e-411a-87b1-d22c29c44ce0,b1ddf5b5-f45f-4dbb-91bb-fe4c7de1f3ea,Nisha Nair,remote_worker,gold,2026-06-20T14:54:28.713808,2024-01-05,groceries,Nature's Basket,1548.15,INR,rule,,,6192,,,0.17,4
+55aab46c-019c-44ae-9ec8-7029e8aa61f1,a96a0875-8836-4c36-9e52-56c4931460da,Tanvi Rao,budget_conscious,green,2026-06-20T14:54:28.713857,2024-01-05,transit,Delhi Metro,85.72,INR,rule,,,257,,,0.36,4
+327ac1aa-c96f-4509-97cc-fd48e5b3222e,a96a0875-8836-4c36-9e52-56c4931460da,Tanvi Rao,budget_conscious,green,2026-06-20T14:54:28.713869,2024-01-05,retail,Myntra,574.0,INR,rule,,,574,,,0.36,4
+90b66919-10b2-48a7-bf18-e05c30ed55bb,a96a0875-8836-4c36-9e52-56c4931460da,Tanvi Rao,budget_conscious,green,2026-06-20T14:54:28.713882,2024-01-05,groceries,Big Bazaar,270.6,INR,rule,,,270,,,0.36,4
+89327017-2acf-4072-9056-36967378a734,a96a0875-8836-4c36-9e52-56c4931460da,Tanvi Rao,budget_conscious,green,2026-06-20T14:54:28.713894,2024-01-05,dining,McDonald's India,172.2,INR,rule,,,172,,,0.36,4
+83c84b93-8357-4092-8fb5-ee3d4101e89c,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.713941,2024-01-05,transit,Mumbai Metro,930.0,INR,rule,,,930,,,0.76,4
+3e9d0e43-971b-49f1-b027-17d2184443bb,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.713954,2024-01-05,dining,Zomato Dining,3255.0,INR,rule,,,9765,,,0.76,4
+88b639cf-0356-4f06-a450-f3c4565cb1b4,505ee324-0ecd-4d78-bb33-4549a353baf4,Shreya Joshi,luxury_spender,platinum,2026-06-20T14:54:28.714028,2024-01-05,hotels,ITC Hotels,6460.71,INR,rule,,,32303,,,0.76,4
+85d6714c-14cb-4eb2-9d96-cd29d6dad51d,b6f444b7-d0e5-4da3-a412-a491a55a2970,Abhishek Banerjee,budget_conscious,green,2026-06-20T14:54:28.714076,2024-01-05,fuel,Shell India,433.12,INR,rule,,,433,,,0.35,4
+840bf330-4b99-445f-8999-73d76603be64,b6f444b7-d0e5-4da3-a412-a491a55a2970,Abhishek Banerjee,budget_conscious,green,2026-06-20T14:54:28.714089,2024-01-05,dining,Social,207.9,INR,rule,,,207,,,0.35,4
+7cf66e42-34f3-4919-b9a5-f6cbf1cccbd3,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.714141,2024-01-05,flights,Air India,4212.0,INR,rule,,,12636,,,0.05,4
+0607805f-3997-4505-9bbf-454d5dee8683,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.714155,2024-01-05,entertainment,BookMyShow,658.55,INR,rule,,,658,,,0.05,4
+8831ba1d-d6ef-46fa-84ea-c6751b6ac7e2,d21809ef-6463-4ecf-95ff-9c0dfd4699ae,Prateek Sharma,remote_worker,gold,2026-06-20T14:54:28.714169,2024-01-05,entertainment,Netflix India,872.3,INR,rule,,,872,,,0.05,4
+64cc52f8-c523-4826-9579-38011d6fed0f,a44e8d2e-895f-42af-a2e3-96be99ec7190,Meera Das,retiree,gold,2026-06-20T14:54:28.714210,2024-01-05,fuel,Essar Oil,448.88,INR,rule,,,448,,,0.29,4
+4b68361d-aaf2-484b-a8c8-453cd3b271af,a44e8d2e-895f-42af-a2e3-96be99ec7190,Meera Das,retiree,gold,2026-06-20T14:54:28.714222,2024-01-05,retail,Myntra,598.5,INR,rule,,,598,,,0.29,4
+45b40981-174f-4c82-9a5d-42220f49ebd0,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.714255,2024-01-05,retail,Myntra,637.0,INR,rule,,,637,,,0.18,4
+1699d5cd-690d-41d7-99ab-18db63edba8e,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.714284,2024-01-05,hotels,Taj Hotels,2922.89,INR,rule,,,2922,,,0.18,4
+f17b057e-e5b9-4576-bacc-9960757d4136,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.714298,2024-01-05,fuel,BPCL,477.75,INR,rule,,,477,,,0.18,4
+17472d75-f8ce-46d0-a974-60d24704edbc,f91d0ac1-2ea5-4729-87b1-b78368586f83,Amit Chauhan,globe_trotter,gold,2026-06-20T14:54:28.714326,2024-01-05,hotels,Taj Hotels,2386.02,INR,rule,,,2386,,,0.18,4
+dc6ae8dc-d36d-4ffb-a12e-6f5caea190b3,8cafc291-c82b-4f1c-9318-ca7d33490eed,Arya Mukherjee,suburban_family,gold,2026-06-20T14:54:28.714382,2024-01-05,transit,Ola,168.74,INR,rule,,,168,,,0.28,4
+ab3d7fb3-c135-4ba9-84f2-64a60a9e514c,8cafc291-c82b-4f1c-9318-ca7d33490eed,Arya Mukherjee,suburban_family,gold,2026-06-20T14:54:28.714396,2024-01-05,fuel,Shell India,696.16,INR,rule,,,696,,,0.28,4
+35f54977-786d-43c1-bffb-0da4ec84b261,4283d912-304a-4fd1-98e7-98c71574d089,Dhruv Das,retiree,gold,2026-06-20T14:54:28.714429,2024-01-05,entertainment,Amazon Prime,97.2,INR,rule,,,97,,,0.38,4
+4b5a8ac6-c942-4a76-9303-ba85235752f7,4283d912-304a-4fd1-98e7-98c71574d089,Dhruv Das,retiree,gold,2026-06-20T14:54:28.714442,2024-01-05,groceries,Nature's Basket,622.98,INR,rule,,,2491,,,0.38,4
+45462fb4-18d0-4f86-95d7-bdda837bf2b4,4283d912-304a-4fd1-98e7-98c71574d089,Dhruv Das,retiree,gold,2026-06-20T14:54:28.714454,2024-01-05,groceries,Zepto,284.58,INR,rule,,,1138,,,0.38,4
+1d817cbb-6757-4898-a90d-40770eebef41,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.714513,2024-01-05,hotels,OYO,1484.16,INR,rule,,,7420,,,0.21,4
+c4d0219c-a2c9-4494-9a1f-0aeee5172c1d,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.714541,2024-01-05,hotels,OYO,1026.65,INR,rule,,,5133,,,0.21,4
+1ff3ca48-371a-477b-bf9c-a86f091256d6,7003b658-2845-4e6c-a0a5-0881b0247378,Arya Varma,globe_trotter,platinum,2026-06-20T14:54:28.714570,2024-01-05,flights,Akasa Air,3222.0,INR,rule,,,16110,,,0.21,4
+95413629-8164-4700-839e-025fd4dba2a9,acb85ba6-dceb-43df-9859-4bdf95a86136,Sneha Yadav,retiree,green,2026-06-20T14:54:28.714612,2024-01-05,groceries,Big Bazaar,257.07,INR,rule,,,257,,,0.47,4
+875d58ed-8ad8-47ea-9411-3e55d858b732,cb3bd3ee-3e71-4ac1-8ceb-16afe5ed17d4,Suresh Verma,retiree,gold,2026-06-20T14:54:28.714637,2024-01-05,groceries,Reliance Fresh,280.5,INR,rule,,,1122,,,0.3,4
+be5608e0-a303-4f79-891e-b98afae6b1e9,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.714678,2024-01-05,dining,Barbeque Nation,5095.66,INR,rule,,,15286,,,0.23,4
+0a21cbeb-852e-4c93-8616-afa43cd690e1,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.714706,2024-01-05,dining,Cafe Coffee Day,2151.78,INR,rule,,,6455,,,0.23,4
+e0831626-4731-44e1-aab4-5a4c9c1a02f5,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.714720,2024-01-05,hotels,ITC Hotels,4187.78,INR,rule,,,20938,,,0.23,4
+3876fef3-f33f-4535-9ea8-867208df432b,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.714732,2024-01-05,retail,Myntra,1482.62,INR,rule,,,1482,,,0.23,4
+b723fe80-7c25-4c8f-a0d2-c8e80e2b6c76,ce689e24-2589-4843-9917-ec1135d2bed3,Kiran Kapoor,corporate_warrior,platinum,2026-06-20T14:54:28.714759,2024-01-05,dining,Barbeque Nation,4524.97,INR,rule,,,13574,,,0.23,4
+e88710fb-0f62-4a27-9b36-da2cb431a3c6,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.714817,2024-01-05,entertainment,PVR Cinemas,555.07,INR,rule,,,555,,,0.24,4
+89b0dc02-ee15-4a94-9146-90f3edb5f2d6,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.714848,2024-01-05,flights,Akasa Air,3168.0,INR,rule,,,9504,,,0.24,4
+c97ce7a4-4d1b-4f5e-bb5c-3eeb26193726,15542d6c-c7f0-48fa-a608-c5110fc0b3af,Meera Desai,globe_trotter,gold,2026-06-20T14:54:28.714876,2024-01-05,groceries,Nature's Basket,377.52,INR,rule,,,1510,,,0.24,4
+4d48cd5a-cdb4-4395-889c-fd90cd2377d7,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.714918,2024-01-05,dining,Haldiram's,1668.51,INR,rule,,,1668,,,0.14,4
+86d59cee-bd1e-4979-b902-305268c78622,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.714930,2024-01-05,dining,Zomato Dining,1888.51,INR,rule,,,1888,,,0.14,4
+de02129e-be05-4877-a421-90052c293ce8,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.714943,2024-01-05,entertainment,PVR Cinemas,570.76,INR,rule,,,570,,,0.14,4
+fcd8b954-f96e-4a30-8d0b-eb22d42f59a1,8a4349a7-5c58-46db-8309-b0d086994b97,Uday Chatterjee,remote_worker,green,2026-06-20T14:54:28.714955,2024-01-05,groceries,Blinkit,1678.43,INR,rule,,,1678,,,0.14,4
+f8a90c8c-ff1c-4092-9cb6-ec4ede329655,7d47b85f-bd09-4d44-ac44-85de1d8edda5,Aditi Varma,young_professional,gold,2026-06-20T14:54:28.715007,2024-01-05,entertainment,Spotify,267.96,INR,rule,,,267,,,0.2,4
+88886ed5-29a4-44fe-8de7-7b47a75ac500,7d47b85f-bd09-4d44-ac44-85de1d8edda5,Aditi Varma,young_professional,gold,2026-06-20T14:54:28.715023,2024-01-05,flights,SpiceJet,2592.0,INR,rule,,,7776,,,0.2,4
+72c05b4d-5ac9-407e-bb55-c0752cdfd858,7d47b85f-bd09-4d44-ac44-85de1d8edda5,Aditi Varma,young_professional,gold,2026-06-20T14:54:28.715036,2024-01-05,entertainment,Hotstar,228.77,INR,rule,,,228,,,0.2,4
+7533980d-1a12-451f-85ec-82541c8f0b04,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.715077,2024-01-05,groceries,Zepto,683.95,INR,rule,,,683,,,0.03,4
+89225901-672a-49ac-b6fa-83b728460cb3,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.715089,2024-01-05,transit,Ola,1108.66,INR,rule,,,1108,,,0.03,4
+a227ba3a-c241-412c-8aee-2b64420d8410,2849d45b-628b-4068-90a0-d6168dc09fb9,Priya Patel,luxury_spender,platinum,2026-06-20T14:54:28.715119,2024-01-05,retail,Croma,5694.24,INR,rule,,,5694,,,0.03,4
