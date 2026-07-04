@@ -1,6 +1,6 @@
-# VaultSim
+# CredSim
 
-VaultSim is a multi-agent AI simulation of a living credit card ecosystem targeting American Express. 250 AI-powered cardholder agents make real-time spending decisions — 90% via rule engine, 10% via Groq LLM — streaming every transaction through Kafka into a live React dashboard. A scenario control panel lets you trigger world events (recession, bonus season, competitor launch) and watch agent behaviour shift in real time.
+CredSim is a multi-agent AI simulation of a living credit card ecosystem targeting American Express. 250 AI-powered cardholder agents make real-time spending decisions — 90% via rule engine, 10% via Groq LLM — streaming every transaction through Kafka into a live React dashboard. A scenario control panel lets you trigger world events (recession, bonus season, competitor launch) and watch agent behaviour shift in real time.
 
 ---
 
